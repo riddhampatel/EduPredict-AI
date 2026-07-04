@@ -1,0 +1,1201 @@
+student_id,student_name,attendance_pct,study_hours,grades,sleep_hours,part_time_job,parent_education,risk_label
+STD0001,Student 0001,79.7,1.0,75.2,9.3,No,Bachelor's,on_track
+STD0002,Student 0002,63.5,4.5,90.7,7.2,No,High School,on_track
+STD0003,Student 0003,85.0,2.0,81.9,6.1,No,Master's,on_track
+STD0004,Student 0004,87.3,1.9,85.8,8.4,No,Bachelor's,on_track
+STD0005,Student 0005,52.6,12.7,83.1,7.8,Yes,Bachelor's,on_track
+STD0006,Student 0006,60.4,6.0,79.1,7.9,No,Bachelor's,on_track
+STD0007,Student 0007,77.5,2.9,90.0,8.4,Yes,High School,on_track
+STD0008,Student 0008,72.2,0.5,84.7,6.4,No,High School,at_risk
+STD0009,Student 0009,75.8,0.6,77.7,7.0,Yes,High School,at_risk
+STD0010,Student 0010,65.8,1.2,71.6,6.9,Yes,No Schooling,at_risk
+STD0011,Student 0011,86.6,3.3,88.4,5.7,No,High School,on_track
+STD0012,Student 0012,85.3,4.5,84.3,6.8,Yes,No Schooling,on_track
+STD0013,Student 0013,76.8,1.6,81.1,8.6,No,No Schooling,on_track
+STD0014,Student 0014,89.5,5.5,93.1,7.4,No,Master's,on_track
+STD0015,Student 0015,81.6,4.9,79.1,5.6,Yes,Bachelor's,on_track
+STD0016,Student 0016,65.7,2.2,73.3,5.4,Yes,High School,at_risk
+STD0017,Student 0017,80.4,1.2,84.6,8.9,No,High School,on_track
+STD0018,Student 0018,64.5,0.5,74.5,7.0,Yes,High School,at_risk
+STD0019,Student 0019,86.5,4.2,79.7,6.4,Yes,Master's,on_track
+STD0020,Student 0020,75.4,3.4,83.0,6.8,Yes,Bachelor's,at_risk
+STD0021,Student 0021,73.8,5.1,77.1,5.5,No,Bachelor's,on_track
+STD0022,Student 0022,67.8,7.6,80.9,8.7,Yes,High School,on_track
+STD0023,Student 0023,90.7,9.4,89.6,6.7,Yes,High School,on_track
+STD0024,Student 0024,74.1,6.6,82.2,8.6,No,Bachelor's,on_track
+STD0025,Student 0025,70.9,2.4,85.7,7.2,No,Master's,on_track
+STD0026,Student 0026,71.8,3.0,73.2,8.7,Yes,High School,at_risk
+STD0027,Student 0027,82.4,6.3,82.0,7.4,Yes,High School,on_track
+STD0028,Student 0028,80.4,1.8,90.7,8.0,No,High School,on_track
+STD0029,Student 0029,81.0,1.9,79.9,7.9,No,High School,on_track
+STD0030,Student 0030,81.2,5.6,87.6,7.8,No,Master's,on_track
+STD0031,Student 0031,100.0,9.7,95.0,7.5,No,Bachelor's,on_track
+STD0032,Student 0032,71.1,6.5,86.7,6.8,Yes,High School,on_track
+STD0033,Student 0033,69.9,5.7,91.6,9.2,No,High School,on_track
+STD0034,Student 0034,66.2,3.2,82.3,6.1,No,High School,at_risk
+STD0035,Student 0035,83.4,1.7,86.2,7.1,No,No Schooling,on_track
+STD0036,Student 0036,89.5,5.2,87.3,7.1,Yes,High School,on_track
+STD0037,Student 0037,74.6,8.7,83.9,7.5,Yes,Bachelor's,on_track
+STD0038,Student 0038,65.9,2.5,68.9,6.6,Yes,Bachelor's,at_risk
+STD0039,Student 0039,66.1,2.0,81.9,7.4,Yes,Primary School,at_risk
+STD0040,Student 0040,83.8,2.1,84.6,6.9,Yes,Bachelor's,on_track
+STD0041,Student 0041,84.9,4.3,81.1,5.4,No,Bachelor's,on_track
+STD0042,Student 0042,82.5,7.2,87.5,7.1,Yes,High School,on_track
+STD0043,Student 0043,68.0,0.5,72.5,5.9,No,Bachelor's,at_risk
+STD0044,Student 0044,78.8,3.5,71.4,5.2,Yes,Bachelor's,at_risk
+STD0045,Student 0045,77.4,1.0,77.6,7.3,Yes,Bachelor's,at_risk
+STD0046,Student 0046,78.6,11.1,93.1,7.6,No,Primary School,on_track
+STD0047,Student 0047,86.5,3.8,82.1,7.7,No,Primary School,on_track
+STD0048,Student 0048,78.7,2.5,74.3,7.7,No,High School,on_track
+STD0049,Student 0049,84.1,4.0,74.7,5.0,No,No Schooling,on_track
+STD0050,Student 0050,76.8,0.8,71.8,5.6,Yes,High School,at_risk
+STD0051,Student 0051,79.5,1.2,79.5,9.3,Yes,Bachelor's,at_risk
+STD0052,Student 0052,83.6,3.5,79.0,5.9,No,Primary School,on_track
+STD0053,Student 0053,58.5,5.6,84.4,7.8,No,High School,on_track
+STD0054,Student 0054,72.2,0.5,75.9,6.3,No,Master's,on_track
+STD0055,Student 0055,70.4,7.4,86.6,7.2,Yes,High School,on_track
+STD0056,Student 0056,68.3,2.6,76.9,6.4,No,High School,at_risk
+STD0057,Student 0057,72.7,5.8,81.1,7.7,No,High School,on_track
+STD0058,Student 0058,93.9,4.5,88.2,7.3,Yes,Primary School,on_track
+STD0059,Student 0059,65.6,10.2,77.3,6.6,Yes,Primary School,on_track
+STD0060,Student 0060,87.6,4.4,90.3,5.9,No,Bachelor's,on_track
+STD0061,Student 0061,55.8,7.2,75.8,7.4,No,High School,at_risk
+STD0062,Student 0062,72.0,2.2,83.5,5.8,No,High School,at_risk
+STD0063,Student 0063,78.0,0.8,78.3,7.6,No,No Schooling,at_risk
+STD0064,Student 0064,83.0,6.3,99.5,10.0,No,Bachelor's,on_track
+STD0065,Student 0065,84.5,0.8,73.6,8.6,Yes,No Schooling,at_risk
+STD0066,Student 0066,85.5,5.5,86.2,7.9,No,Bachelor's,on_track
+STD0067,Student 0067,71.8,1.3,77.0,7.0,Yes,High School,at_risk
+STD0068,Student 0068,70.5,4.1,86.2,5.0,No,High School,on_track
+STD0069,Student 0069,86.3,10.3,100.0,5.6,Yes,Primary School,on_track
+STD0070,Student 0070,73.7,5.3,83.1,8.5,Yes,Primary School,on_track
+STD0071,Student 0071,60.7,2.9,86.5,6.2,No,High School,at_risk
+STD0072,Student 0072,62.4,4.5,76.9,6.3,No,Bachelor's,on_track
+STD0073,Student 0073,65.0,2.2,83.5,6.9,No,Primary School,on_track
+STD0074,Student 0074,82.0,12.8,91.6,5.9,No,High School,on_track
+STD0075,Student 0075,77.7,1.9,82.1,5.8,No,High School,at_risk
+STD0076,Student 0076,84.3,3.1,71.2,7.0,No,Primary School,on_track
+STD0077,Student 0077,70.9,4.9,75.3,6.1,No,High School,on_track
+STD0078,Student 0078,77.9,4.3,86.6,6.3,No,Primary School,on_track
+STD0079,Student 0079,83.5,4.6,78.4,6.2,No,High School,on_track
+STD0080,Student 0080,72.3,2.3,83.1,7.7,No,Primary School,on_track
+STD0081,Student 0081,81.5,2.8,89.0,6.8,No,High School,on_track
+STD0082,Student 0082,68.1,6.2,77.2,6.9,Yes,High School,at_risk
+STD0083,Student 0083,71.6,6.0,79.9,7.8,No,High School,on_track
+STD0084,Student 0084,71.4,4.4,76.0,6.9,Yes,High School,on_track
+STD0085,Student 0085,61.6,7.8,74.4,6.8,Yes,Master's,on_track
+STD0086,Student 0086,81.8,6.3,89.2,7.6,No,High School,on_track
+STD0087,Student 0087,70.4,5.8,82.3,7.8,Yes,Bachelor's,on_track
+STD0088,Student 0088,76.1,0.8,77.0,6.9,No,Primary School,at_risk
+STD0089,Student 0089,81.8,4.3,96.4,7.2,No,High School,on_track
+STD0090,Student 0090,81.4,3.8,76.5,6.2,Yes,No Schooling,on_track
+STD0091,Student 0091,84.0,8.4,100.0,6.2,No,High School,on_track
+STD0092,Student 0092,74.8,3.0,73.0,7.9,Yes,Bachelor's,at_risk
+STD0093,Student 0093,70.9,3.6,82.3,7.6,No,Bachelor's,on_track
+STD0094,Student 0094,75.0,1.3,87.2,7.6,No,High School,on_track
+STD0095,Student 0095,55.8,1.6,76.5,7.4,Yes,Bachelor's,at_risk
+STD0096,Student 0096,58.6,8.5,77.9,7.2,Yes,Primary School,at_risk
+STD0097,Student 0097,60.1,4.6,79.6,7.9,Yes,No Schooling,at_risk
+STD0098,Student 0098,64.0,10.3,92.3,8.1,No,Bachelor's,on_track
+STD0099,Student 0099,80.8,2.9,78.3,8.1,Yes,Primary School,on_track
+STD0100,Student 0100,65.1,0.9,78.9,7.0,No,No Schooling,at_risk
+STD0101,Student 0101,71.5,2.6,89.6,8.6,Yes,Master's,on_track
+STD0102,Student 0102,91.6,2.3,89.9,7.4,No,Master's,on_track
+STD0103,Student 0103,71.7,5.4,84.9,7.8,Yes,Bachelor's,on_track
+STD0104,Student 0104,84.9,5.2,93.1,7.4,No,High School,on_track
+STD0105,Student 0105,64.8,4.8,68.8,7.4,Yes,Bachelor's,at_risk
+STD0106,Student 0106,73.5,12.4,96.7,6.3,No,Primary School,on_track
+STD0107,Student 0107,64.6,7.5,79.5,7.9,No,High School,on_track
+STD0108,Student 0108,71.9,1.7,75.3,10.0,Yes,High School,at_risk
+STD0109,Student 0109,86.1,6.5,100.0,6.7,No,Master's,on_track
+STD0110,Student 0110,55.3,3.4,70.5,7.2,Yes,Master's,at_risk
+STD0111,Student 0111,81.2,2.9,78.9,6.6,No,Bachelor's,on_track
+STD0112,Student 0112,78.9,8.1,96.9,6.6,No,Primary School,on_track
+STD0113,Student 0113,68.9,1.6,74.0,8.8,No,High School,at_risk
+STD0114,Student 0114,58.6,6.2,73.5,6.4,Yes,Primary School,at_risk
+STD0115,Student 0115,76.9,5.5,89.6,6.6,Yes,Master's,on_track
+STD0116,Student 0116,69.6,1.6,72.5,5.4,Yes,Primary School,at_risk
+STD0117,Student 0117,78.8,0.7,66.1,6.3,Yes,No Schooling,at_risk
+STD0118,Student 0118,76.3,3.2,80.1,5.2,Yes,Bachelor's,at_risk
+STD0119,Student 0119,95.2,6.9,93.3,7.8,No,High School,on_track
+STD0120,Student 0120,73.1,4.3,95.8,10.0,No,Bachelor's,on_track
+STD0121,Student 0121,63.7,8.3,81.4,6.7,No,No Schooling,on_track
+STD0122,Student 0122,78.2,4.1,88.7,5.3,No,Bachelor's,on_track
+STD0123,Student 0123,78.6,8.6,99.7,8.1,Yes,No Schooling,on_track
+STD0124,Student 0124,92.3,2.1,80.7,6.3,No,No Schooling,on_track
+STD0125,Student 0125,86.0,4.8,85.5,8.5,Yes,High School,on_track
+STD0126,Student 0126,80.3,2.5,85.0,6.8,No,Primary School,on_track
+STD0127,Student 0127,93.6,3.1,82.7,6.4,No,High School,on_track
+STD0128,Student 0128,61.7,3.6,79.3,6.9,No,No Schooling,at_risk
+STD0129,Student 0129,68.3,4.3,81.0,7.9,No,No Schooling,on_track
+STD0130,Student 0130,64.9,1.9,71.3,6.8,Yes,Bachelor's,at_risk
+STD0131,Student 0131,71.3,4.6,82.5,6.6,No,Primary School,on_track
+STD0132,Student 0132,59.5,3.5,73.6,6.9,Yes,Bachelor's,at_risk
+STD0133,Student 0133,83.6,1.0,81.4,5.7,No,Bachelor's,on_track
+STD0134,Student 0134,73.3,0.6,74.7,7.5,No,No Schooling,at_risk
+STD0135,Student 0135,58.4,7.0,72.4,5.1,Yes,Bachelor's,at_risk
+STD0136,Student 0136,63.8,3.0,76.5,6.6,No,High School,on_track
+STD0137,Student 0137,79.8,0.9,81.3,7.9,No,High School,on_track
+STD0138,Student 0138,86.1,9.5,89.6,7.4,Yes,No Schooling,on_track
+STD0139,Student 0139,100.0,4.9,96.4,7.7,No,Bachelor's,on_track
+STD0140,Student 0140,100.0,4.2,81.7,7.0,No,High School,on_track
+STD0141,Student 0141,81.0,1.7,79.3,8.4,No,High School,on_track
+STD0142,Student 0142,64.1,1.0,74.6,8.1,No,Master's,at_risk
+STD0143,Student 0143,50.4,3.8,69.7,7.6,No,High School,at_risk
+STD0144,Student 0144,79.2,3.3,91.3,8.1,Yes,Master's,on_track
+STD0145,Student 0145,66.2,1.4,77.4,7.9,No,Bachelor's,on_track
+STD0146,Student 0146,71.0,1.3,78.5,6.6,No,Master's,on_track
+STD0147,Student 0147,68.7,1.3,72.4,5.6,No,Master's,at_risk
+STD0148,Student 0148,74.3,1.2,79.5,7.6,No,Master's,on_track
+STD0149,Student 0149,88.8,2.0,78.9,7.7,No,Primary School,on_track
+STD0150,Student 0150,77.9,4.2,85.1,8.3,No,Bachelor's,on_track
+STD0151,Student 0151,74.1,4.7,77.2,6.1,No,Bachelor's,on_track
+STD0152,Student 0152,63.6,3.3,75.3,6.1,No,Bachelor's,at_risk
+STD0153,Student 0153,55.9,3.7,61.3,7.6,No,High School,at_risk
+STD0154,Student 0154,70.2,4.9,76.0,7.0,No,Master's,on_track
+STD0155,Student 0155,75.4,0.5,84.7,5.0,No,Primary School,at_risk
+STD0156,Student 0156,97.2,3.9,93.2,7.5,Yes,High School,on_track
+STD0157,Student 0157,77.6,7.7,91.6,5.1,Yes,High School,on_track
+STD0158,Student 0158,87.8,2.9,93.4,6.1,No,Primary School,on_track
+STD0159,Student 0159,70.0,6.8,91.4,8.6,No,Bachelor's,on_track
+STD0160,Student 0160,61.8,3.0,76.7,9.1,No,No Schooling,at_risk
+STD0161,Student 0161,64.4,5.1,69.8,5.8,Yes,Bachelor's,at_risk
+STD0162,Student 0162,67.3,4.2,83.8,6.7,Yes,Bachelor's,on_track
+STD0163,Student 0163,100.0,1.2,88.8,7.1,No,High School,on_track
+STD0164,Student 0164,66.1,1.5,93.8,9.1,No,Bachelor's,on_track
+STD0165,Student 0165,86.1,8.6,87.7,6.6,Yes,Primary School,on_track
+STD0166,Student 0166,65.2,5.9,93.7,6.6,No,Bachelor's,on_track
+STD0167,Student 0167,87.2,3.1,87.5,8.8,No,Master's,on_track
+STD0168,Student 0168,80.6,2.8,91.1,6.7,No,Primary School,on_track
+STD0169,Student 0169,74.1,1.7,87.4,7.9,Yes,Bachelor's,on_track
+STD0170,Student 0170,75.5,4.4,76.0,5.5,No,High School,on_track
+STD0171,Student 0171,68.1,1.9,74.6,6.9,No,High School,at_risk
+STD0172,Student 0172,81.4,2.5,75.1,5.3,No,Bachelor's,on_track
+STD0173,Student 0173,70.5,2.0,66.6,5.9,Yes,High School,at_risk
+STD0174,Student 0174,61.3,5.6,85.9,8.0,No,Bachelor's,on_track
+STD0175,Student 0175,60.7,3.0,75.5,7.0,No,Primary School,at_risk
+STD0176,Student 0176,78.1,3.7,80.4,6.7,Yes,High School,on_track
+STD0177,Student 0177,94.9,1.3,88.9,6.3,No,Master's,on_track
+STD0178,Student 0178,77.9,2.0,70.1,6.9,No,Primary School,on_track
+STD0179,Student 0179,74.6,3.8,91.0,7.4,No,High School,on_track
+STD0180,Student 0180,79.4,0.8,75.9,8.2,Yes,Primary School,at_risk
+STD0181,Student 0181,91.7,2.8,87.4,4.2,No,Bachelor's,on_track
+STD0182,Student 0182,78.6,3.3,82.8,6.2,Yes,High School,at_risk
+STD0183,Student 0183,71.1,1.1,86.2,7.3,No,High School,on_track
+STD0184,Student 0184,89.3,6.6,91.4,7.0,No,Primary School,on_track
+STD0185,Student 0185,81.1,4.3,70.2,7.5,Yes,High School,on_track
+STD0186,Student 0186,94.4,3.0,86.1,7.4,Yes,Master's,on_track
+STD0187,Student 0187,78.2,1.9,78.7,6.8,Yes,High School,at_risk
+STD0188,Student 0188,61.3,0.7,66.8,6.5,No,High School,at_risk
+STD0189,Student 0189,59.6,6.3,81.6,6.8,No,Bachelor's,on_track
+STD0190,Student 0190,95.8,2.4,87.8,8.4,No,High School,on_track
+STD0191,Student 0191,96.7,0.9,74.2,6.3,Yes,High School,on_track
+STD0192,Student 0192,73.8,1.9,80.3,7.0,Yes,High School,at_risk
+STD0193,Student 0193,71.4,4.6,76.3,7.3,Yes,Primary School,at_risk
+STD0194,Student 0194,93.5,4.0,89.6,8.8,No,Bachelor's,on_track
+STD0195,Student 0195,62.7,1.4,71.9,6.8,No,Master's,at_risk
+STD0196,Student 0196,65.3,7.0,92.8,8.2,No,Master's,on_track
+STD0197,Student 0197,83.7,0.9,79.9,8.5,Yes,Master's,on_track
+STD0198,Student 0198,71.3,7.9,88.1,7.0,No,High School,on_track
+STD0199,Student 0199,75.9,3.9,77.0,6.9,Yes,High School,on_track
+STD0200,Student 0200,74.0,2.5,83.1,6.7,No,Bachelor's,on_track
+STD0201,Student 0201,80.1,2.8,91.1,6.8,No,Master's,on_track
+STD0202,Student 0202,92.9,3.6,94.1,8.0,No,Bachelor's,on_track
+STD0203,Student 0203,77.1,4.8,89.7,7.4,No,High School,on_track
+STD0204,Student 0204,83.7,0.6,82.0,7.4,Yes,Bachelor's,at_risk
+STD0205,Student 0205,51.4,1.8,61.9,5.9,No,Bachelor's,at_risk
+STD0206,Student 0206,75.4,3.5,72.7,6.0,Yes,Master's,on_track
+STD0207,Student 0207,65.9,7.2,86.2,9.5,No,Bachelor's,on_track
+STD0208,Student 0208,61.4,7.0,74.7,6.9,Yes,High School,at_risk
+STD0209,Student 0209,65.5,9.0,76.2,6.2,Yes,High School,on_track
+STD0210,Student 0210,72.0,6.8,73.4,8.7,Yes,High School,on_track
+STD0211,Student 0211,87.0,1.7,73.1,7.4,Yes,High School,at_risk
+STD0212,Student 0212,60.1,3.3,76.2,7.7,No,Master's,at_risk
+STD0213,Student 0213,76.4,6.8,87.3,6.9,No,High School,on_track
+STD0214,Student 0214,70.2,6.4,76.3,6.7,Yes,High School,on_track
+STD0215,Student 0215,72.1,2.9,80.9,6.9,No,High School,on_track
+STD0216,Student 0216,88.0,4.8,84.7,5.6,No,Bachelor's,on_track
+STD0217,Student 0217,82.5,2.3,86.5,7.0,Yes,High School,on_track
+STD0218,Student 0218,92.0,0.9,84.3,7.4,No,Primary School,on_track
+STD0219,Student 0219,74.1,3.1,88.3,9.1,No,Master's,on_track
+STD0220,Student 0220,67.6,2.9,80.5,7.2,No,High School,on_track
+STD0221,Student 0221,73.3,2.3,68.7,4.5,No,High School,at_risk
+STD0222,Student 0222,78.9,4.9,85.3,7.0,No,Primary School,on_track
+STD0223,Student 0223,78.1,2.8,75.3,10.0,Yes,High School,on_track
+STD0224,Student 0224,63.0,4.4,76.6,8.1,Yes,Bachelor's,on_track
+STD0225,Student 0225,77.1,5.6,80.8,6.2,No,Master's,on_track
+STD0226,Student 0226,78.7,13.3,100.0,7.8,No,No Schooling,on_track
+STD0227,Student 0227,100.0,3.1,82.0,6.3,No,Master's,on_track
+STD0228,Student 0228,98.5,7.2,91.3,5.6,Yes,Bachelor's,on_track
+STD0229,Student 0229,65.8,3.9,79.4,6.7,Yes,High School,at_risk
+STD0230,Student 0230,72.6,4.1,84.7,7.2,Yes,Primary School,on_track
+STD0231,Student 0231,58.4,3.1,65.6,5.0,Yes,High School,at_risk
+STD0232,Student 0232,68.9,3.7,75.8,5.8,Yes,Master's,at_risk
+STD0233,Student 0233,79.8,2.8,84.5,7.1,No,High School,on_track
+STD0234,Student 0234,90.5,6.4,100.0,6.7,No,High School,on_track
+STD0235,Student 0235,67.3,1.9,69.1,7.5,No,Bachelor's,at_risk
+STD0236,Student 0236,68.2,0.9,69.2,5.8,No,Master's,at_risk
+STD0237,Student 0237,50.2,2.2,86.1,7.9,Yes,Bachelor's,at_risk
+STD0238,Student 0238,74.0,2.0,76.9,5.8,No,Bachelor's,on_track
+STD0239,Student 0239,63.3,2.2,63.8,8.9,Yes,Primary School,at_risk
+STD0240,Student 0240,69.6,3.0,74.2,5.2,No,Master's,on_track
+STD0241,Student 0241,65.5,2.2,55.7,5.9,Yes,High School,at_risk
+STD0242,Student 0242,74.9,3.0,83.8,7.6,No,Primary School,on_track
+STD0243,Student 0243,54.9,2.2,80.6,8.9,No,Master's,at_risk
+STD0244,Student 0244,58.4,4.5,73.0,7.4,No,Primary School,at_risk
+STD0245,Student 0245,100.0,13.2,100.0,7.7,No,Primary School,on_track
+STD0246,Student 0246,60.6,3.9,83.5,7.1,No,Bachelor's,on_track
+STD0247,Student 0247,62.8,2.3,61.1,6.0,Yes,High School,at_risk
+STD0248,Student 0248,98.0,0.5,78.0,6.6,No,Primary School,on_track
+STD0249,Student 0249,100.0,10.5,98.8,5.8,No,Bachelor's,on_track
+STD0250,Student 0250,61.9,4.0,72.5,5.7,No,Bachelor's,on_track
+STD0251,Student 0251,71.6,3.0,79.4,7.5,No,Bachelor's,on_track
+STD0252,Student 0252,80.1,0.5,71.0,5.9,No,Primary School,at_risk
+STD0253,Student 0253,96.7,3.1,91.5,7.5,No,High School,on_track
+STD0254,Student 0254,64.2,3.7,76.3,5.7,No,Bachelor's,at_risk
+STD0255,Student 0255,73.1,2.2,80.2,7.4,Yes,Primary School,at_risk
+STD0256,Student 0256,85.3,1.0,79.8,6.6,Yes,Primary School,at_risk
+STD0257,Student 0257,81.2,1.0,80.7,8.6,Yes,No Schooling,at_risk
+STD0258,Student 0258,71.5,10.7,83.5,7.5,No,High School,on_track
+STD0259,Student 0259,74.4,3.6,83.6,8.5,Yes,Primary School,on_track
+STD0260,Student 0260,59.5,2.2,68.7,6.3,Yes,Bachelor's,at_risk
+STD0261,Student 0261,73.1,3.5,77.4,7.2,Yes,Master's,on_track
+STD0262,Student 0262,72.8,3.3,86.5,6.0,No,Primary School,on_track
+STD0263,Student 0263,78.8,0.9,71.8,6.6,Yes,Bachelor's,at_risk
+STD0264,Student 0264,69.3,6.1,88.7,6.8,Yes,Primary School,on_track
+STD0265,Student 0265,81.7,2.9,91.9,6.3,No,No Schooling,on_track
+STD0266,Student 0266,88.2,3.6,86.9,5.8,Yes,Bachelor's,on_track
+STD0267,Student 0267,77.9,8.5,83.1,5.5,No,High School,on_track
+STD0268,Student 0268,80.2,1.1,64.7,4.5,No,Master's,at_risk
+STD0269,Student 0269,76.6,1.8,85.8,5.9,No,High School,on_track
+STD0270,Student 0270,76.0,4.2,85.5,7.8,No,Primary School,on_track
+STD0271,Student 0271,67.3,6.1,77.0,5.3,No,High School,on_track
+STD0272,Student 0272,79.8,2.1,84.0,5.6,Yes,Primary School,at_risk
+STD0273,Student 0273,74.8,2.2,74.3,9.1,Yes,Master's,at_risk
+STD0274,Student 0274,100.0,5.2,87.1,6.4,Yes,Bachelor's,on_track
+STD0275,Student 0275,94.9,12.6,100.0,7.5,Yes,High School,on_track
+STD0276,Student 0276,80.6,3.5,78.8,7.8,No,High School,on_track
+STD0277,Student 0277,66.8,1.8,73.9,7.8,Yes,Bachelor's,at_risk
+STD0278,Student 0278,62.7,1.4,76.1,5.4,Yes,Bachelor's,at_risk
+STD0279,Student 0279,90.3,3.0,88.4,6.8,No,No Schooling,on_track
+STD0280,Student 0280,79.2,5.9,92.9,5.3,No,No Schooling,on_track
+STD0281,Student 0281,81.8,14.0,100.0,9.8,Yes,Primary School,on_track
+STD0282,Student 0282,55.1,2.7,68.6,5.3,Yes,High School,at_risk
+STD0283,Student 0283,87.1,3.5,68.1,5.9,Yes,High School,at_risk
+STD0284,Student 0284,81.5,9.5,82.2,6.0,Yes,Primary School,on_track
+STD0285,Student 0285,62.7,4.1,81.7,5.5,No,High School,on_track
+STD0286,Student 0286,70.3,3.9,74.0,8.6,No,High School,on_track
+STD0287,Student 0287,79.2,8.4,92.4,9.8,No,Primary School,on_track
+STD0288,Student 0288,76.6,3.6,84.7,6.6,No,Master's,on_track
+STD0289,Student 0289,72.5,1.5,85.8,5.6,No,High School,on_track
+STD0290,Student 0290,74.8,7.3,81.6,4.6,No,High School,on_track
+STD0291,Student 0291,73.0,0.8,70.2,6.8,Yes,High School,at_risk
+STD0292,Student 0292,77.8,6.5,83.8,6.8,Yes,High School,on_track
+STD0293,Student 0293,93.7,3.3,90.3,6.4,No,Master's,on_track
+STD0294,Student 0294,45.2,2.7,70.0,7.3,No,High School,at_risk
+STD0295,Student 0295,73.2,2.6,84.0,7.5,Yes,High School,at_risk
+STD0296,Student 0296,78.1,3.0,75.1,7.5,Yes,Master's,on_track
+STD0297,Student 0297,79.6,2.4,79.4,6.8,Yes,Bachelor's,on_track
+STD0298,Student 0298,71.5,4.6,80.6,5.9,Yes,Bachelor's,on_track
+STD0299,Student 0299,54.9,2.4,72.3,7.8,No,Primary School,at_risk
+STD0300,Student 0300,79.9,3.4,89.2,7.1,No,Primary School,on_track
+STD0301,Student 0301,96.7,0.5,88.1,8.1,No,Bachelor's,on_track
+STD0302,Student 0302,57.6,3.3,78.4,8.0,Yes,High School,at_risk
+STD0303,Student 0303,86.4,2.3,80.8,5.5,Yes,Bachelor's,on_track
+STD0304,Student 0304,72.1,6.2,85.8,5.5,No,Bachelor's,on_track
+STD0305,Student 0305,75.3,2.8,76.8,6.3,No,High School,at_risk
+STD0306,Student 0306,63.4,5.6,72.8,5.9,Yes,High School,at_risk
+STD0307,Student 0307,72.0,5.2,88.8,7.9,Yes,High School,on_track
+STD0308,Student 0308,91.6,5.3,95.5,7.5,No,High School,on_track
+STD0309,Student 0309,83.0,2.8,79.8,8.3,No,Bachelor's,on_track
+STD0310,Student 0310,96.8,3.5,92.1,7.5,No,Bachelor's,on_track
+STD0311,Student 0311,90.1,4.5,75.5,7.3,No,High School,on_track
+STD0312,Student 0312,81.3,3.6,83.1,8.4,No,Bachelor's,on_track
+STD0313,Student 0313,96.9,2.8,95.8,7.6,No,High School,on_track
+STD0314,Student 0314,81.3,1.6,77.9,7.2,Yes,Bachelor's,at_risk
+STD0315,Student 0315,85.9,3.4,89.0,8.7,No,Primary School,on_track
+STD0316,Student 0316,72.4,0.9,59.9,7.2,No,Bachelor's,at_risk
+STD0317,Student 0317,76.8,0.5,72.6,6.8,Yes,Bachelor's,at_risk
+STD0318,Student 0318,67.6,1.3,77.7,6.2,No,High School,at_risk
+STD0319,Student 0319,87.9,5.3,93.5,7.9,No,High School,on_track
+STD0320,Student 0320,61.9,4.0,82.4,8.5,Yes,Master's,on_track
+STD0321,Student 0321,85.4,5.3,84.1,7.0,Yes,Primary School,on_track
+STD0322,Student 0322,73.7,1.9,80.6,8.5,No,Bachelor's,on_track
+STD0323,Student 0323,90.1,6.6,82.0,4.9,No,Master's,on_track
+STD0324,Student 0324,85.0,1.0,81.2,7.0,No,Master's,on_track
+STD0325,Student 0325,97.8,1.3,80.1,7.1,No,High School,on_track
+STD0326,Student 0326,84.8,6.6,78.5,6.3,No,Bachelor's,on_track
+STD0327,Student 0327,57.1,3.8,73.2,9.7,No,Master's,at_risk
+STD0328,Student 0328,75.2,5.3,94.3,7.0,No,High School,on_track
+STD0329,Student 0329,61.9,4.0,76.4,6.7,No,Primary School,at_risk
+STD0330,Student 0330,69.8,2.2,80.1,7.1,No,No Schooling,on_track
+STD0331,Student 0331,94.1,1.2,80.4,4.9,No,Bachelor's,on_track
+STD0332,Student 0332,83.7,0.6,69.7,6.3,No,High School,on_track
+STD0333,Student 0333,67.6,10.1,92.9,8.2,Yes,Primary School,on_track
+STD0334,Student 0334,63.8,0.7,60.7,6.4,No,High School,at_risk
+STD0335,Student 0335,76.4,8.2,85.5,6.2,No,Bachelor's,on_track
+STD0336,Student 0336,61.4,3.6,75.8,8.5,Yes,High School,at_risk
+STD0337,Student 0337,67.9,4.1,84.0,8.6,No,Master's,on_track
+STD0338,Student 0338,79.7,3.9,81.2,7.7,No,Bachelor's,on_track
+STD0339,Student 0339,89.9,4.9,74.8,6.6,Yes,Master's,on_track
+STD0340,Student 0340,83.3,1.8,74.5,6.8,Yes,Master's,at_risk
+STD0341,Student 0341,48.5,0.5,63.2,6.2,No,High School,at_risk
+STD0342,Student 0342,79.7,2.1,76.3,6.0,No,Bachelor's,on_track
+STD0343,Student 0343,76.9,4.6,85.8,6.0,Yes,No Schooling,on_track
+STD0344,Student 0344,81.0,1.3,73.5,6.4,No,Master's,on_track
+STD0345,Student 0345,95.4,6.7,91.6,6.0,Yes,High School,on_track
+STD0346,Student 0346,51.2,3.1,72.3,5.4,No,Bachelor's,at_risk
+STD0347,Student 0347,68.9,1.2,83.2,7.3,No,Bachelor's,on_track
+STD0348,Student 0348,83.1,3.7,85.4,7.4,No,Primary School,on_track
+STD0349,Student 0349,57.0,4.5,84.6,9.0,No,Bachelor's,on_track
+STD0350,Student 0350,93.7,4.8,89.3,6.4,No,No Schooling,on_track
+STD0351,Student 0351,80.4,6.6,92.0,7.4,No,High School,on_track
+STD0352,Student 0352,86.2,0.9,70.7,7.4,Yes,High School,at_risk
+STD0353,Student 0353,69.1,6.6,65.3,6.8,Yes,High School,on_track
+STD0354,Student 0354,85.8,7.0,91.3,7.9,Yes,High School,on_track
+STD0355,Student 0355,88.8,1.2,87.8,8.0,No,Master's,on_track
+STD0356,Student 0356,78.8,1.4,84.2,7.5,No,High School,on_track
+STD0357,Student 0357,78.8,5.5,83.4,6.8,No,High School,on_track
+STD0358,Student 0358,79.2,2.5,87.6,6.7,Yes,Master's,on_track
+STD0359,Student 0359,65.6,7.7,77.2,5.6,Yes,Bachelor's,at_risk
+STD0360,Student 0360,74.2,9.1,91.8,6.2,No,No Schooling,on_track
+STD0361,Student 0361,74.2,1.2,81.8,6.4,No,Master's,on_track
+STD0362,Student 0362,80.6,1.7,87.4,5.9,Yes,No Schooling,on_track
+STD0363,Student 0363,88.0,3.6,82.6,7.6,Yes,High School,on_track
+STD0364,Student 0364,63.3,0.5,68.2,8.4,Yes,High School,at_risk
+STD0365,Student 0365,74.5,0.6,68.0,6.1,No,Bachelor's,at_risk
+STD0366,Student 0366,93.8,1.6,92.8,7.4,Yes,Primary School,on_track
+STD0367,Student 0367,67.1,11.1,91.9,6.0,No,Primary School,on_track
+STD0368,Student 0368,66.1,4.0,82.4,6.8,No,Bachelor's,on_track
+STD0369,Student 0369,78.4,2.0,99.4,6.3,No,Primary School,on_track
+STD0370,Student 0370,86.1,1.4,86.3,7.8,No,High School,on_track
+STD0371,Student 0371,76.1,1.2,67.4,6.4,Yes,Bachelor's,at_risk
+STD0372,Student 0372,91.9,2.1,86.8,8.2,No,Bachelor's,on_track
+STD0373,Student 0373,86.3,2.0,78.3,6.8,No,Primary School,on_track
+STD0374,Student 0374,86.1,2.8,78.9,6.4,Yes,High School,on_track
+STD0375,Student 0375,82.6,4.7,79.5,5.7,Yes,Master's,on_track
+STD0376,Student 0376,100.0,3.1,87.9,7.4,No,High School,on_track
+STD0377,Student 0377,73.5,5.7,78.1,8.1,No,No Schooling,on_track
+STD0378,Student 0378,52.0,2.7,79.5,7.4,Yes,Primary School,at_risk
+STD0379,Student 0379,95.3,9.5,99.8,9.6,Yes,High School,on_track
+STD0380,Student 0380,70.5,5.6,81.1,8.7,Yes,Master's,on_track
+STD0381,Student 0381,77.3,3.9,88.2,6.8,No,High School,on_track
+STD0382,Student 0382,91.7,4.7,92.8,6.8,No,No Schooling,on_track
+STD0383,Student 0383,56.8,2.2,76.4,7.6,No,High School,at_risk
+STD0384,Student 0384,61.0,2.8,79.5,6.2,No,No Schooling,at_risk
+STD0385,Student 0385,56.8,2.7,77.2,8.4,No,High School,at_risk
+STD0386,Student 0386,66.5,1.8,81.6,7.5,No,Master's,on_track
+STD0387,Student 0387,81.3,1.0,82.6,7.4,Yes,Bachelor's,at_risk
+STD0388,Student 0388,82.3,4.9,85.6,7.9,Yes,No Schooling,on_track
+STD0389,Student 0389,79.3,6.3,89.2,9.0,No,High School,on_track
+STD0390,Student 0390,59.0,4.4,87.6,7.3,No,Primary School,on_track
+STD0391,Student 0391,48.3,3.1,69.4,7.0,No,Primary School,at_risk
+STD0392,Student 0392,76.7,12.3,100.0,8.8,No,High School,on_track
+STD0393,Student 0393,70.3,2.0,82.5,8.2,No,High School,at_risk
+STD0394,Student 0394,81.5,4.0,78.1,6.7,Yes,Bachelor's,on_track
+STD0395,Student 0395,84.4,6.9,82.6,7.1,Yes,Master's,on_track
+STD0396,Student 0396,77.7,1.3,75.0,7.3,Yes,Primary School,at_risk
+STD0397,Student 0397,85.1,5.1,86.1,7.5,No,Master's,on_track
+STD0398,Student 0398,78.8,9.9,82.7,5.6,No,High School,on_track
+STD0399,Student 0399,82.4,3.3,75.6,5.4,Yes,High School,at_risk
+STD0400,Student 0400,67.5,3.8,77.2,6.1,Yes,Bachelor's,at_risk
+STD0401,Student 0401,73.8,2.0,86.3,6.0,No,No Schooling,on_track
+STD0402,Student 0402,78.4,4.7,88.0,6.4,No,High School,on_track
+STD0403,Student 0403,85.8,1.8,69.2,7.8,No,Bachelor's,on_track
+STD0404,Student 0404,71.3,3.2,80.9,6.9,Yes,High School,at_risk
+STD0405,Student 0405,82.3,0.9,78.3,7.3,No,Master's,on_track
+STD0406,Student 0406,72.8,0.5,78.6,5.8,No,Primary School,at_risk
+STD0407,Student 0407,74.6,2.3,80.0,6.6,No,Bachelor's,on_track
+STD0408,Student 0408,86.0,2.3,84.4,7.7,No,No Schooling,on_track
+STD0409,Student 0409,52.1,2.5,73.0,7.8,No,Primary School,at_risk
+STD0410,Student 0410,60.4,5.5,79.2,6.3,No,High School,on_track
+STD0411,Student 0411,58.2,6.5,89.1,7.3,No,Master's,on_track
+STD0412,Student 0412,48.0,4.1,76.6,9.5,No,Primary School,at_risk
+STD0413,Student 0413,67.9,5.3,89.1,7.1,No,Master's,on_track
+STD0414,Student 0414,85.0,1.8,88.5,6.3,No,Primary School,on_track
+STD0415,Student 0415,72.6,1.5,82.5,6.9,No,High School,on_track
+STD0416,Student 0416,78.4,4.7,71.5,7.2,Yes,High School,on_track
+STD0417,Student 0417,89.1,1.3,87.5,6.9,Yes,Primary School,on_track
+STD0418,Student 0418,91.9,1.2,82.5,7.1,No,Master's,on_track
+STD0419,Student 0419,75.2,14.0,100.0,5.5,No,High School,on_track
+STD0420,Student 0420,92.2,3.5,81.7,6.0,No,Bachelor's,on_track
+STD0421,Student 0421,77.1,2.3,74.3,6.9,No,High School,on_track
+STD0422,Student 0422,66.0,2.1,88.9,6.9,No,High School,on_track
+STD0423,Student 0423,68.9,0.9,70.1,6.5,No,Bachelor's,at_risk
+STD0424,Student 0424,58.2,4.1,80.5,6.9,Yes,Master's,at_risk
+STD0425,Student 0425,65.3,2.7,75.2,7.2,Yes,Bachelor's,at_risk
+STD0426,Student 0426,71.7,6.3,84.2,8.1,No,High School,on_track
+STD0427,Student 0427,85.6,4.8,84.5,7.0,Yes,Bachelor's,on_track
+STD0428,Student 0428,96.6,2.6,81.8,7.5,No,Bachelor's,on_track
+STD0429,Student 0429,59.4,0.5,71.8,6.5,No,High School,at_risk
+STD0430,Student 0430,80.7,3.5,78.9,7.7,No,Bachelor's,on_track
+STD0431,Student 0431,63.5,3.3,72.8,7.5,Yes,High School,at_risk
+STD0432,Student 0432,81.7,0.5,87.4,8.1,No,Bachelor's,on_track
+STD0433,Student 0433,74.4,4.5,82.8,7.9,Yes,Master's,on_track
+STD0434,Student 0434,54.0,1.2,63.7,7.7,No,Master's,at_risk
+STD0435,Student 0435,87.1,6.6,92.9,7.0,Yes,Bachelor's,on_track
+STD0436,Student 0436,68.7,3.1,80.1,7.4,No,Bachelor's,on_track
+STD0437,Student 0437,69.6,2.0,76.7,8.3,No,Bachelor's,at_risk
+STD0438,Student 0438,63.2,3.9,79.0,6.4,Yes,Primary School,at_risk
+STD0439,Student 0439,68.1,3.7,75.1,6.4,Yes,High School,at_risk
+STD0440,Student 0440,81.1,3.6,78.2,7.3,No,High School,on_track
+STD0441,Student 0441,73.7,6.0,93.9,7.6,Yes,No Schooling,on_track
+STD0442,Student 0442,79.9,4.0,80.5,6.2,Yes,Master's,on_track
+STD0443,Student 0443,80.3,1.9,81.6,7.0,No,Master's,on_track
+STD0444,Student 0444,91.8,2.7,85.0,7.0,No,High School,on_track
+STD0445,Student 0445,71.9,8.1,92.3,4.7,No,High School,on_track
+STD0446,Student 0446,58.3,1.8,70.6,6.9,No,Bachelor's,at_risk
+STD0447,Student 0447,88.8,4.4,79.4,6.9,No,High School,on_track
+STD0448,Student 0448,72.0,6.1,81.1,6.9,No,Bachelor's,on_track
+STD0449,Student 0449,89.4,4.7,99.4,8.7,No,Master's,on_track
+STD0450,Student 0450,80.6,3.5,88.0,5.8,No,High School,on_track
+STD0451,Student 0451,74.4,3.9,76.9,6.2,Yes,Primary School,at_risk
+STD0452,Student 0452,80.2,4.9,87.8,4.2,Yes,High School,on_track
+STD0453,Student 0453,99.4,1.7,92.7,6.6,No,No Schooling,on_track
+STD0454,Student 0454,100.0,3.3,85.7,6.7,Yes,High School,on_track
+STD0455,Student 0455,76.8,12.2,94.2,6.5,No,No Schooling,on_track
+STD0456,Student 0456,77.9,4.5,85.0,8.3,Yes,Primary School,on_track
+STD0457,Student 0457,88.9,3.6,83.9,8.0,No,High School,on_track
+STD0458,Student 0458,65.9,2.5,74.5,7.2,Yes,Primary School,at_risk
+STD0459,Student 0459,80.0,1.8,83.2,6.7,No,Bachelor's,on_track
+STD0460,Student 0460,75.7,4.0,74.8,8.2,No,Primary School,on_track
+STD0461,Student 0461,79.8,4.2,84.2,7.1,No,Master's,on_track
+STD0462,Student 0462,66.0,3.1,72.4,6.2,Yes,Primary School,at_risk
+STD0463,Student 0463,56.9,14.0,91.7,5.2,Yes,Primary School,on_track
+STD0464,Student 0464,51.1,1.9,60.0,6.6,No,No Schooling,at_risk
+STD0465,Student 0465,62.6,1.5,70.5,7.9,Yes,Bachelor's,at_risk
+STD0466,Student 0466,70.5,2.5,79.7,9.6,No,High School,at_risk
+STD0467,Student 0467,72.5,3.2,83.6,7.2,Yes,High School,on_track
+STD0468,Student 0468,99.2,1.7,83.9,6.3,Yes,Primary School,on_track
+STD0469,Student 0469,89.3,3.9,97.6,5.8,No,Master's,on_track
+STD0470,Student 0470,64.5,4.2,84.6,7.7,No,Primary School,on_track
+STD0471,Student 0471,80.2,5.3,78.8,5.2,Yes,High School,on_track
+STD0472,Student 0472,71.1,2.2,81.5,7.7,No,Master's,on_track
+STD0473,Student 0473,72.6,7.7,83.2,8.0,Yes,Primary School,on_track
+STD0474,Student 0474,78.2,5.1,91.8,7.6,No,High School,on_track
+STD0475,Student 0475,83.4,1.9,75.0,6.9,No,Bachelor's,on_track
+STD0476,Student 0476,71.9,1.7,74.6,7.7,No,High School,at_risk
+STD0477,Student 0477,88.8,2.7,89.3,7.3,No,No Schooling,on_track
+STD0478,Student 0478,62.3,4.3,81.9,6.2,Yes,High School,at_risk
+STD0479,Student 0479,76.1,4.7,73.9,9.1,No,No Schooling,on_track
+STD0480,Student 0480,100.0,5.1,100.0,6.7,No,Master's,on_track
+STD0481,Student 0481,78.7,11.7,96.1,8.0,No,Bachelor's,on_track
+STD0482,Student 0482,93.2,0.6,70.5,4.4,No,High School,at_risk
+STD0483,Student 0483,77.1,3.1,66.4,8.5,No,Primary School,at_risk
+STD0484,Student 0484,83.0,11.1,89.3,8.7,No,Bachelor's,on_track
+STD0485,Student 0485,75.3,5.5,85.5,7.1,No,Bachelor's,on_track
+STD0486,Student 0486,74.0,1.5,79.6,7.7,No,No Schooling,on_track
+STD0487,Student 0487,66.6,3.8,84.6,7.7,No,Master's,on_track
+STD0488,Student 0488,81.2,2.9,79.9,6.4,No,High School,on_track
+STD0489,Student 0489,65.8,2.9,72.4,7.7,No,Bachelor's,on_track
+STD0490,Student 0490,84.0,2.2,76.9,6.2,Yes,High School,at_risk
+STD0491,Student 0491,89.0,3.6,87.2,6.4,No,Primary School,on_track
+STD0492,Student 0492,80.4,6.8,88.7,8.3,Yes,Bachelor's,on_track
+STD0493,Student 0493,72.6,2.4,76.6,8.2,No,Bachelor's,on_track
+STD0494,Student 0494,81.4,5.1,88.2,6.3,Yes,High School,on_track
+STD0495,Student 0495,72.3,5.7,76.6,6.3,Yes,No Schooling,on_track
+STD0496,Student 0496,87.2,7.6,86.9,6.4,No,Bachelor's,on_track
+STD0497,Student 0497,54.0,1.6,70.1,7.9,No,Primary School,at_risk
+STD0498,Student 0498,72.0,3.4,86.5,6.0,No,High School,on_track
+STD0499,Student 0499,52.1,2.0,71.9,7.5,No,Bachelor's,at_risk
+STD0500,Student 0500,58.1,3.6,70.0,7.9,Yes,No Schooling,at_risk
+STD0501,Student 0501,92.4,3.6,94.4,7.0,No,No Schooling,on_track
+STD0502,Student 0502,86.7,1.3,97.8,8.2,No,No Schooling,on_track
+STD0503,Student 0503,67.4,3.7,81.1,6.8,No,Master's,on_track
+STD0504,Student 0504,58.0,12.1,96.1,6.9,No,High School,on_track
+STD0505,Student 0505,40.4,4.7,73.3,6.0,Yes,Bachelor's,at_risk
+STD0506,Student 0506,69.5,1.1,74.8,8.2,No,Master's,at_risk
+STD0507,Student 0507,100.0,1.6,87.9,6.3,No,Bachelor's,on_track
+STD0508,Student 0508,81.2,3.3,73.8,7.5,Yes,High School,on_track
+STD0509,Student 0509,69.3,1.6,76.4,7.0,No,High School,at_risk
+STD0510,Student 0510,81.6,7.4,85.4,5.9,No,High School,on_track
+STD0511,Student 0511,57.3,1.0,65.8,6.4,Yes,High School,at_risk
+STD0512,Student 0512,72.4,4.7,80.8,8.6,No,Master's,on_track
+STD0513,Student 0513,77.2,0.8,74.5,7.3,Yes,Bachelor's,at_risk
+STD0514,Student 0514,75.0,3.2,80.5,6.0,Yes,High School,at_risk
+STD0515,Student 0515,85.5,1.4,83.0,7.4,No,High School,on_track
+STD0516,Student 0516,80.1,5.3,72.2,6.9,Yes,Master's,on_track
+STD0517,Student 0517,84.0,6.6,85.8,10.0,Yes,Primary School,on_track
+STD0518,Student 0518,67.7,4.2,72.3,7.4,No,Bachelor's,on_track
+STD0519,Student 0519,86.8,6.8,89.1,6.7,Yes,High School,on_track
+STD0520,Student 0520,95.5,0.5,90.5,8.7,No,Bachelor's,on_track
+STD0521,Student 0521,64.4,3.7,78.2,5.1,No,Bachelor's,at_risk
+STD0522,Student 0522,65.3,4.7,72.7,7.2,Yes,High School,at_risk
+STD0523,Student 0523,92.0,5.1,95.1,9.3,No,Primary School,on_track
+STD0524,Student 0524,73.7,4.5,77.1,7.0,Yes,Bachelor's,on_track
+STD0525,Student 0525,92.8,5.2,82.3,5.2,No,High School,on_track
+STD0526,Student 0526,70.7,3.7,81.7,6.7,Yes,High School,at_risk
+STD0527,Student 0527,93.5,1.1,92.6,8.7,No,High School,on_track
+STD0528,Student 0528,77.6,2.2,84.3,7.5,Yes,High School,at_risk
+STD0529,Student 0529,79.1,7.4,85.0,6.2,No,Bachelor's,on_track
+STD0530,Student 0530,94.8,6.9,97.3,6.3,Yes,Primary School,on_track
+STD0531,Student 0531,71.7,4.6,75.8,6.5,Yes,High School,on_track
+STD0532,Student 0532,64.7,5.4,86.0,7.5,No,Master's,on_track
+STD0533,Student 0533,70.6,6.4,83.9,8.6,No,No Schooling,on_track
+STD0534,Student 0534,81.4,4.6,86.5,8.3,No,High School,on_track
+STD0535,Student 0535,57.2,7.3,64.2,7.6,Yes,Bachelor's,at_risk
+STD0536,Student 0536,83.6,7.1,83.9,5.6,Yes,Master's,on_track
+STD0537,Student 0537,69.5,14.0,94.6,5.6,No,High School,on_track
+STD0538,Student 0538,89.8,2.3,84.4,7.7,No,Bachelor's,on_track
+STD0539,Student 0539,47.3,2.3,79.6,5.6,No,Primary School,at_risk
+STD0540,Student 0540,66.6,4.4,73.5,6.9,No,High School,on_track
+STD0541,Student 0541,55.8,10.7,83.2,7.4,No,Master's,on_track
+STD0542,Student 0542,66.1,7.6,75.0,5.8,Yes,Master's,on_track
+STD0543,Student 0543,79.0,5.8,82.7,6.0,No,High School,on_track
+STD0544,Student 0544,73.8,8.0,94.7,7.0,No,High School,on_track
+STD0545,Student 0545,73.0,4.7,89.7,7.7,Yes,High School,on_track
+STD0546,Student 0546,74.1,2.7,78.3,8.3,No,No Schooling,on_track
+STD0547,Student 0547,78.4,12.4,89.7,7.8,Yes,Master's,on_track
+STD0548,Student 0548,63.9,4.5,69.7,7.2,Yes,Bachelor's,at_risk
+STD0549,Student 0549,84.5,7.0,98.0,6.3,No,High School,on_track
+STD0550,Student 0550,84.0,0.5,83.3,5.9,Yes,High School,at_risk
+STD0551,Student 0551,80.6,0.5,79.0,6.5,No,High School,on_track
+STD0552,Student 0552,82.7,3.8,74.5,7.6,Yes,Primary School,on_track
+STD0553,Student 0553,79.6,1.6,70.6,7.5,Yes,Bachelor's,at_risk
+STD0554,Student 0554,100.0,4.0,87.1,4.8,Yes,High School,on_track
+STD0555,Student 0555,75.0,2.3,79.6,6.2,Yes,Primary School,at_risk
+STD0556,Student 0556,72.3,14.0,86.0,8.4,No,Bachelor's,on_track
+STD0557,Student 0557,67.0,6.7,79.0,7.2,Yes,Master's,on_track
+STD0558,Student 0558,63.6,8.5,93.5,5.5,No,Primary School,on_track
+STD0559,Student 0559,61.1,0.5,75.0,9.7,No,High School,at_risk
+STD0560,Student 0560,65.3,5.8,91.3,7.1,No,High School,on_track
+STD0561,Student 0561,75.2,2.9,82.7,7.5,Yes,Primary School,on_track
+STD0562,Student 0562,80.0,8.6,85.8,7.5,No,High School,on_track
+STD0563,Student 0563,76.6,5.2,83.4,6.7,No,Bachelor's,on_track
+STD0564,Student 0564,66.8,3.3,77.6,6.3,No,Primary School,on_track
+STD0565,Student 0565,86.8,1.2,77.1,9.4,Yes,Primary School,on_track
+STD0566,Student 0566,84.9,3.7,82.0,8.2,No,Master's,on_track
+STD0567,Student 0567,74.1,7.3,97.9,8.0,No,High School,on_track
+STD0568,Student 0568,68.2,8.9,79.3,7.7,Yes,Bachelor's,on_track
+STD0569,Student 0569,82.6,2.6,85.6,6.0,Yes,Bachelor's,on_track
+STD0570,Student 0570,78.3,14.0,98.1,8.5,No,Bachelor's,on_track
+STD0571,Student 0571,58.6,6.9,76.9,6.2,Yes,Bachelor's,at_risk
+STD0572,Student 0572,75.2,1.6,80.2,7.4,Yes,Bachelor's,on_track
+STD0573,Student 0573,79.1,1.3,71.7,5.3,Yes,Bachelor's,at_risk
+STD0574,Student 0574,65.2,3.1,79.2,4.9,No,High School,at_risk
+STD0575,Student 0575,78.3,2.6,70.6,7.5,No,High School,on_track
+STD0576,Student 0576,58.5,4.8,76.6,6.2,Yes,High School,at_risk
+STD0577,Student 0577,92.0,3.5,71.2,4.9,No,High School,on_track
+STD0578,Student 0578,91.0,2.7,86.6,7.7,No,Primary School,on_track
+STD0579,Student 0579,73.0,0.8,82.4,9.4,Yes,High School,on_track
+STD0580,Student 0580,80.4,5.3,92.8,8.6,No,High School,on_track
+STD0581,Student 0581,47.1,0.8,56.9,6.8,Yes,No Schooling,at_risk
+STD0582,Student 0582,62.1,6.9,72.5,7.1,Yes,High School,at_risk
+STD0583,Student 0583,72.5,0.5,74.4,8.1,No,Bachelor's,at_risk
+STD0584,Student 0584,63.1,0.7,76.9,8.3,No,High School,at_risk
+STD0585,Student 0585,84.6,1.6,70.7,6.7,No,Bachelor's,on_track
+STD0586,Student 0586,100.0,2.4,89.9,7.1,No,High School,on_track
+STD0587,Student 0587,61.9,2.0,78.0,7.4,No,Master's,at_risk
+STD0588,Student 0588,66.0,2.4,76.7,7.7,No,Bachelor's,on_track
+STD0589,Student 0589,78.8,4.1,87.8,7.0,No,No Schooling,on_track
+STD0590,Student 0590,95.3,1.6,88.4,7.0,No,Master's,on_track
+STD0591,Student 0591,61.3,4.1,73.7,8.6,Yes,No Schooling,at_risk
+STD0592,Student 0592,79.0,0.5,69.7,8.4,No,High School,on_track
+STD0593,Student 0593,97.9,1.6,89.5,7.6,No,Bachelor's,on_track
+STD0594,Student 0594,56.2,0.7,64.8,9.0,Yes,High School,at_risk
+STD0595,Student 0595,60.6,6.9,78.4,6.7,No,High School,on_track
+STD0596,Student 0596,70.9,1.8,83.7,8.9,No,High School,on_track
+STD0597,Student 0597,69.8,5.1,92.3,7.7,No,No Schooling,on_track
+STD0598,Student 0598,85.8,0.5,85.4,10.0,No,No Schooling,on_track
+STD0599,Student 0599,78.9,8.8,93.4,5.8,No,No Schooling,on_track
+STD0600,Student 0600,54.7,3.6,62.4,6.3,Yes,No Schooling,at_risk
+STD0601,Student 0601,82.2,3.3,86.9,7.6,No,Bachelor's,on_track
+STD0602,Student 0602,69.1,0.8,76.8,7.5,No,High School,at_risk
+STD0603,Student 0603,91.3,1.4,95.4,9.2,No,High School,on_track
+STD0604,Student 0604,68.5,2.8,75.1,6.4,No,Bachelor's,on_track
+STD0605,Student 0605,68.4,1.5,73.5,8.1,Yes,No Schooling,at_risk
+STD0606,Student 0606,82.5,6.5,94.0,8.4,Yes,High School,on_track
+STD0607,Student 0607,85.2,3.5,86.7,7.9,No,Bachelor's,on_track
+STD0608,Student 0608,81.4,1.5,70.6,6.0,Yes,Master's,at_risk
+STD0609,Student 0609,55.8,5.8,96.2,8.6,No,High School,on_track
+STD0610,Student 0610,82.5,2.5,79.0,8.5,No,No Schooling,on_track
+STD0611,Student 0611,63.6,5.6,78.5,7.8,Yes,Bachelor's,on_track
+STD0612,Student 0612,78.8,2.2,80.9,7.3,Yes,Master's,on_track
+STD0613,Student 0613,58.9,4.9,80.7,7.3,No,High School,on_track
+STD0614,Student 0614,81.4,2.4,78.6,7.0,Yes,Primary School,at_risk
+STD0615,Student 0615,66.3,6.5,83.5,7.8,No,No Schooling,on_track
+STD0616,Student 0616,60.6,0.6,71.8,7.1,No,High School,at_risk
+STD0617,Student 0617,84.6,1.1,71.3,6.2,Yes,Master's,at_risk
+STD0618,Student 0618,78.9,3.0,91.3,5.9,Yes,Bachelor's,on_track
+STD0619,Student 0619,68.6,1.9,75.7,6.3,No,High School,at_risk
+STD0620,Student 0620,93.4,2.4,88.0,7.3,Yes,Bachelor's,on_track
+STD0621,Student 0621,70.7,5.3,81.6,7.1,No,Bachelor's,on_track
+STD0622,Student 0622,76.4,2.3,76.1,7.3,Yes,High School,on_track
+STD0623,Student 0623,79.2,4.2,79.6,7.7,Yes,Bachelor's,on_track
+STD0624,Student 0624,68.6,1.6,67.4,6.4,No,High School,on_track
+STD0625,Student 0625,81.7,0.5,78.1,8.7,Yes,High School,at_risk
+STD0626,Student 0626,69.6,5.6,77.4,6.8,Yes,High School,at_risk
+STD0627,Student 0627,71.1,10.1,97.2,6.6,No,High School,on_track
+STD0628,Student 0628,92.4,3.9,82.9,7.6,No,Master's,on_track
+STD0629,Student 0629,63.5,3.1,68.5,5.1,Yes,High School,at_risk
+STD0630,Student 0630,47.0,3.6,62.8,6.2,Yes,High School,at_risk
+STD0631,Student 0631,95.3,8.0,100.0,8.2,No,High School,on_track
+STD0632,Student 0632,100.0,4.0,84.7,5.2,No,High School,on_track
+STD0633,Student 0633,71.1,5.8,89.4,8.3,No,High School,on_track
+STD0634,Student 0634,52.8,5.6,85.5,8.8,No,Bachelor's,on_track
+STD0635,Student 0635,72.3,6.8,85.1,6.7,No,High School,on_track
+STD0636,Student 0636,72.6,3.1,73.2,7.4,No,High School,on_track
+STD0637,Student 0637,73.7,2.2,70.0,8.3,Yes,Bachelor's,at_risk
+STD0638,Student 0638,62.6,4.9,84.7,6.6,No,No Schooling,at_risk
+STD0639,Student 0639,83.0,6.5,83.4,8.1,No,Bachelor's,on_track
+STD0640,Student 0640,82.3,7.3,92.2,6.4,No,High School,on_track
+STD0641,Student 0641,58.1,8.7,84.0,6.6,No,High School,on_track
+STD0642,Student 0642,84.4,6.1,87.5,6.2,Yes,Bachelor's,on_track
+STD0643,Student 0643,100.0,2.1,92.8,7.5,No,Bachelor's,on_track
+STD0644,Student 0644,78.1,3.9,80.2,8.4,No,Bachelor's,on_track
+STD0645,Student 0645,72.0,3.7,75.7,6.9,No,High School,on_track
+STD0646,Student 0646,74.3,3.4,84.8,5.7,No,High School,on_track
+STD0647,Student 0647,83.4,4.9,82.5,5.9,No,Bachelor's,on_track
+STD0648,Student 0648,55.2,2.9,55.1,7.5,Yes,High School,at_risk
+STD0649,Student 0649,78.0,2.9,89.1,9.1,No,Bachelor's,on_track
+STD0650,Student 0650,71.3,10.5,85.7,7.5,No,High School,on_track
+STD0651,Student 0651,98.2,3.2,92.8,6.7,No,Bachelor's,on_track
+STD0652,Student 0652,73.9,6.8,96.3,7.9,No,Primary School,on_track
+STD0653,Student 0653,96.0,7.0,95.1,6.8,No,High School,on_track
+STD0654,Student 0654,62.8,4.0,84.4,6.7,No,Primary School,on_track
+STD0655,Student 0655,83.0,2.9,84.3,6.0,No,High School,on_track
+STD0656,Student 0656,79.8,1.6,89.5,8.6,Yes,Bachelor's,on_track
+STD0657,Student 0657,65.6,0.7,65.5,4.3,No,High School,at_risk
+STD0658,Student 0658,78.1,5.2,87.1,8.0,No,High School,on_track
+STD0659,Student 0659,90.6,4.5,93.0,6.6,No,Master's,on_track
+STD0660,Student 0660,72.1,5.7,83.1,6.6,No,Bachelor's,on_track
+STD0661,Student 0661,55.7,2.3,79.6,9.0,Yes,High School,at_risk
+STD0662,Student 0662,75.8,11.2,90.5,6.3,No,Master's,on_track
+STD0663,Student 0663,65.2,4.7,92.4,6.4,No,High School,on_track
+STD0664,Student 0664,71.9,3.1,93.5,7.0,No,Bachelor's,on_track
+STD0665,Student 0665,75.0,0.5,77.0,7.6,Yes,Primary School,at_risk
+STD0666,Student 0666,55.5,2.5,76.9,6.6,No,High School,at_risk
+STD0667,Student 0667,56.6,5.9,81.0,5.4,Yes,High School,at_risk
+STD0668,Student 0668,81.8,8.5,84.0,6.1,No,Primary School,on_track
+STD0669,Student 0669,69.7,3.5,74.5,8.5,No,High School,on_track
+STD0670,Student 0670,45.2,9.4,84.6,7.2,Yes,Primary School,at_risk
+STD0671,Student 0671,85.4,1.5,85.7,7.6,No,Bachelor's,on_track
+STD0672,Student 0672,79.3,4.6,84.0,6.8,No,Primary School,on_track
+STD0673,Student 0673,67.4,4.7,80.7,6.4,No,Primary School,on_track
+STD0674,Student 0674,60.2,5.2,64.1,8.9,Yes,Master's,at_risk
+STD0675,Student 0675,86.0,3.8,85.7,6.9,No,Bachelor's,on_track
+STD0676,Student 0676,80.2,4.4,77.1,6.6,Yes,Master's,on_track
+STD0677,Student 0677,100.0,1.5,95.7,8.3,No,High School,on_track
+STD0678,Student 0678,81.0,8.0,96.3,6.3,No,No Schooling,on_track
+STD0679,Student 0679,80.7,6.3,87.9,6.4,Yes,High School,on_track
+STD0680,Student 0680,74.0,4.3,85.7,7.1,No,High School,on_track
+STD0681,Student 0681,85.8,6.4,81.8,7.1,No,No Schooling,on_track
+STD0682,Student 0682,83.5,8.2,96.3,7.4,No,Master's,on_track
+STD0683,Student 0683,91.0,5.1,93.8,9.4,Yes,Bachelor's,on_track
+STD0684,Student 0684,69.7,12.0,97.4,7.5,Yes,Bachelor's,on_track
+STD0685,Student 0685,70.8,5.4,93.5,4.5,No,High School,on_track
+STD0686,Student 0686,70.3,1.7,65.1,7.5,Yes,Bachelor's,at_risk
+STD0687,Student 0687,85.5,4.1,85.0,7.1,No,High School,on_track
+STD0688,Student 0688,94.0,6.6,86.0,7.1,Yes,Master's,on_track
+STD0689,Student 0689,70.5,8.2,85.6,7.4,Yes,High School,on_track
+STD0690,Student 0690,70.9,3.9,81.7,7.1,No,Primary School,on_track
+STD0691,Student 0691,79.8,1.6,76.6,7.0,Yes,No Schooling,at_risk
+STD0692,Student 0692,73.1,2.9,88.0,7.8,No,Bachelor's,on_track
+STD0693,Student 0693,87.4,1.0,72.7,6.5,Yes,Master's,at_risk
+STD0694,Student 0694,49.0,5.8,69.1,6.1,No,Master's,at_risk
+STD0695,Student 0695,66.1,2.5,75.2,10.0,No,Bachelor's,at_risk
+STD0696,Student 0696,66.6,2.0,74.2,6.3,No,Master's,at_risk
+STD0697,Student 0697,48.2,6.2,69.6,7.2,No,Bachelor's,on_track
+STD0698,Student 0698,64.4,9.3,84.9,5.5,No,High School,on_track
+STD0699,Student 0699,65.0,1.9,75.9,7.2,No,Bachelor's,at_risk
+STD0700,Student 0700,73.6,3.9,73.2,6.1,Yes,No Schooling,at_risk
+STD0701,Student 0701,89.4,3.0,91.7,6.6,No,Primary School,on_track
+STD0702,Student 0702,73.1,8.4,86.5,8.2,Yes,High School,on_track
+STD0703,Student 0703,63.6,3.3,85.1,7.6,No,Primary School,on_track
+STD0704,Student 0704,75.3,1.5,75.8,7.7,Yes,Master's,on_track
+STD0705,Student 0705,88.6,3.4,84.8,5.2,No,Master's,on_track
+STD0706,Student 0706,64.3,7.3,83.3,9.1,No,High School,on_track
+STD0707,Student 0707,65.1,2.9,76.5,5.8,No,Bachelor's,on_track
+STD0708,Student 0708,82.7,2.1,89.7,8.8,No,High School,on_track
+STD0709,Student 0709,73.3,3.1,76.9,8.2,Yes,Primary School,at_risk
+STD0710,Student 0710,83.8,1.5,83.2,7.7,Yes,High School,on_track
+STD0711,Student 0711,75.8,3.0,76.2,6.2,No,Primary School,on_track
+STD0712,Student 0712,84.4,2.2,88.9,7.3,No,High School,on_track
+STD0713,Student 0713,63.6,13.3,85.2,6.6,Yes,Primary School,on_track
+STD0714,Student 0714,75.9,0.5,83.7,7.1,No,Primary School,on_track
+STD0715,Student 0715,73.5,1.7,79.5,6.8,No,Primary School,on_track
+STD0716,Student 0716,61.4,2.1,78.6,4.9,Yes,Master's,at_risk
+STD0717,Student 0717,57.2,1.5,67.9,8.3,No,No Schooling,at_risk
+STD0718,Student 0718,84.2,4.6,75.0,7.0,Yes,High School,on_track
+STD0719,Student 0719,71.8,1.9,71.3,6.6,Yes,High School,at_risk
+STD0720,Student 0720,63.7,0.9,65.8,6.5,No,High School,at_risk
+STD0721,Student 0721,74.8,3.7,71.4,7.5,Yes,High School,on_track
+STD0722,Student 0722,89.5,2.7,89.3,6.1,No,No Schooling,on_track
+STD0723,Student 0723,48.6,2.0,67.9,4.6,No,Bachelor's,at_risk
+STD0724,Student 0724,58.0,8.3,81.1,7.5,No,High School,on_track
+STD0725,Student 0725,64.9,4.7,79.1,7.7,No,Bachelor's,on_track
+STD0726,Student 0726,93.5,4.3,86.6,6.9,No,High School,on_track
+STD0727,Student 0727,79.4,4.8,94.4,5.8,No,High School,on_track
+STD0728,Student 0728,85.2,4.6,83.6,7.2,No,High School,on_track
+STD0729,Student 0729,62.3,2.8,67.2,5.5,No,Primary School,at_risk
+STD0730,Student 0730,62.6,1.9,79.3,6.0,No,High School,at_risk
+STD0731,Student 0731,81.4,3.7,79.4,6.3,Yes,No Schooling,on_track
+STD0732,Student 0732,76.7,2.8,95.5,8.0,No,High School,on_track
+STD0733,Student 0733,82.6,0.5,77.4,6.7,No,Bachelor's,at_risk
+STD0734,Student 0734,73.7,1.4,83.6,6.6,No,Primary School,on_track
+STD0735,Student 0735,79.3,2.5,91.8,9.3,No,No Schooling,on_track
+STD0736,Student 0736,77.9,6.3,85.0,7.5,No,Bachelor's,on_track
+STD0737,Student 0737,85.3,3.7,79.1,7.5,Yes,High School,on_track
+STD0738,Student 0738,85.7,1.7,87.7,6.7,No,Bachelor's,on_track
+STD0739,Student 0739,56.6,1.3,75.4,6.4,No,Master's,at_risk
+STD0740,Student 0740,49.0,7.2,63.8,4.7,Yes,Master's,at_risk
+STD0741,Student 0741,88.0,2.9,77.5,8.2,Yes,High School,on_track
+STD0742,Student 0742,90.3,0.5,65.6,7.6,Yes,High School,at_risk
+STD0743,Student 0743,63.8,3.1,81.3,6.9,No,Bachelor's,on_track
+STD0744,Student 0744,53.7,5.4,75.9,6.9,No,Bachelor's,on_track
+STD0745,Student 0745,77.2,1.3,80.1,7.9,No,Bachelor's,on_track
+STD0746,Student 0746,87.2,3.5,71.3,5.4,Yes,High School,on_track
+STD0747,Student 0747,97.6,3.8,83.8,6.5,No,No Schooling,on_track
+STD0748,Student 0748,82.2,1.3,77.7,5.9,No,Primary School,on_track
+STD0749,Student 0749,71.5,7.6,85.6,9.0,No,Primary School,on_track
+STD0750,Student 0750,65.3,3.8,77.9,8.1,Yes,Primary School,on_track
+STD0751,Student 0751,76.1,2.5,78.7,4.7,Yes,Master's,at_risk
+STD0752,Student 0752,72.4,3.0,92.5,5.4,No,No Schooling,on_track
+STD0753,Student 0753,63.8,1.1,74.8,7.0,No,Bachelor's,at_risk
+STD0754,Student 0754,100.0,1.1,90.6,6.6,Yes,Master's,on_track
+STD0755,Student 0755,97.4,2.3,82.3,5.6,No,High School,on_track
+STD0756,Student 0756,89.6,2.5,75.4,9.2,Yes,High School,on_track
+STD0757,Student 0757,64.9,2.8,72.8,7.4,Yes,Bachelor's,at_risk
+STD0758,Student 0758,86.3,8.1,84.3,7.6,No,High School,on_track
+STD0759,Student 0759,83.7,5.2,87.4,6.3,No,High School,on_track
+STD0760,Student 0760,81.3,0.6,76.9,7.9,No,Bachelor's,on_track
+STD0761,Student 0761,91.0,7.1,81.3,6.7,No,Bachelor's,on_track
+STD0762,Student 0762,83.6,2.3,94.0,6.8,No,Bachelor's,on_track
+STD0763,Student 0763,84.9,5.6,83.2,7.8,Yes,Master's,on_track
+STD0764,Student 0764,83.6,2.5,72.3,5.3,No,High School,on_track
+STD0765,Student 0765,80.1,3.6,92.1,8.9,No,Bachelor's,on_track
+STD0766,Student 0766,54.6,1.2,67.8,7.3,No,Bachelor's,at_risk
+STD0767,Student 0767,77.0,4.2,92.6,8.5,No,Bachelor's,on_track
+STD0768,Student 0768,69.3,6.0,78.3,5.9,No,Bachelor's,on_track
+STD0769,Student 0769,60.6,0.7,65.5,6.1,Yes,Bachelor's,at_risk
+STD0770,Student 0770,96.2,6.1,91.0,5.8,Yes,Master's,on_track
+STD0771,Student 0771,96.7,1.9,92.0,7.4,No,High School,on_track
+STD0772,Student 0772,92.3,9.8,100.0,7.2,No,Bachelor's,on_track
+STD0773,Student 0773,79.1,5.6,82.5,6.6,Yes,High School,on_track
+STD0774,Student 0774,92.2,5.0,89.3,6.0,Yes,High School,on_track
+STD0775,Student 0775,76.1,3.0,85.0,5.7,No,Bachelor's,on_track
+STD0776,Student 0776,78.4,14.0,96.7,7.0,Yes,Bachelor's,on_track
+STD0777,Student 0777,62.9,2.3,71.6,6.6,Yes,High School,at_risk
+STD0778,Student 0778,80.8,1.4,72.1,6.3,No,High School,at_risk
+STD0779,Student 0779,76.7,2.0,86.7,8.8,No,High School,on_track
+STD0780,Student 0780,60.4,6.7,82.1,7.0,No,Primary School,on_track
+STD0781,Student 0781,75.4,3.6,82.1,8.5,No,High School,on_track
+STD0782,Student 0782,75.0,3.2,85.7,6.5,Yes,Master's,on_track
+STD0783,Student 0783,97.6,2.4,80.8,7.4,No,High School,on_track
+STD0784,Student 0784,86.7,3.1,92.5,7.0,Yes,Master's,on_track
+STD0785,Student 0785,76.1,2.2,75.3,5.2,Yes,Primary School,at_risk
+STD0786,Student 0786,79.0,5.3,90.4,8.7,No,Bachelor's,on_track
+STD0787,Student 0787,76.5,2.8,79.5,7.0,No,High School,on_track
+STD0788,Student 0788,73.6,2.0,70.9,7.9,No,Bachelor's,on_track
+STD0789,Student 0789,63.0,6.4,77.1,6.3,Yes,Bachelor's,on_track
+STD0790,Student 0790,74.2,1.5,81.2,6.9,No,Bachelor's,on_track
+STD0791,Student 0791,67.0,3.6,82.8,6.1,No,Master's,on_track
+STD0792,Student 0792,61.0,0.5,73.7,8.5,No,High School,at_risk
+STD0793,Student 0793,82.1,1.0,68.8,7.4,No,No Schooling,at_risk
+STD0794,Student 0794,80.7,2.5,74.5,7.5,No,High School,on_track
+STD0795,Student 0795,54.6,2.2,87.5,8.6,No,Bachelor's,at_risk
+STD0796,Student 0796,74.5,2.2,75.5,8.4,No,High School,on_track
+STD0797,Student 0797,87.9,5.7,100.0,7.9,No,High School,on_track
+STD0798,Student 0798,88.7,5.9,83.5,5.5,No,High School,on_track
+STD0799,Student 0799,88.3,4.2,86.3,6.3,No,High School,on_track
+STD0800,Student 0800,76.5,1.4,79.0,6.0,Yes,Bachelor's,at_risk
+STD0801,Student 0801,65.9,3.1,71.2,7.9,Yes,Bachelor's,at_risk
+STD0802,Student 0802,63.0,10.7,98.4,7.3,No,Bachelor's,on_track
+STD0803,Student 0803,80.1,14.0,98.3,5.6,No,Bachelor's,on_track
+STD0804,Student 0804,80.6,6.4,91.3,6.9,No,Master's,on_track
+STD0805,Student 0805,91.4,1.5,78.5,5.5,Yes,High School,at_risk
+STD0806,Student 0806,89.2,3.1,91.0,7.0,No,Master's,on_track
+STD0807,Student 0807,74.4,4.0,90.3,5.3,No,Primary School,on_track
+STD0808,Student 0808,61.1,3.5,77.6,7.7,No,Bachelor's,on_track
+STD0809,Student 0809,72.2,6.8,93.8,7.5,Yes,Bachelor's,on_track
+STD0810,Student 0810,78.6,5.5,85.6,9.2,No,High School,on_track
+STD0811,Student 0811,73.6,1.4,81.2,8.0,Yes,High School,at_risk
+STD0812,Student 0812,69.1,2.1,80.7,6.6,No,High School,at_risk
+STD0813,Student 0813,79.0,6.4,79.4,8.0,Yes,High School,on_track
+STD0814,Student 0814,70.0,8.3,83.6,5.6,Yes,Master's,on_track
+STD0815,Student 0815,68.5,4.0,76.2,6.0,Yes,High School,at_risk
+STD0816,Student 0816,79.7,8.9,87.5,7.5,No,Primary School,on_track
+STD0817,Student 0817,71.2,3.7,80.8,4.7,No,High School,on_track
+STD0818,Student 0818,78.9,1.6,82.1,7.1,No,High School,on_track
+STD0819,Student 0819,79.3,5.2,84.8,6.0,No,No Schooling,on_track
+STD0820,Student 0820,62.3,14.0,93.0,7.2,No,High School,on_track
+STD0821,Student 0821,70.2,1.1,75.5,5.9,No,High School,at_risk
+STD0822,Student 0822,93.3,8.7,95.1,7.6,No,Primary School,on_track
+STD0823,Student 0823,62.1,5.0,80.9,7.1,No,High School,on_track
+STD0824,Student 0824,50.6,2.0,69.6,8.6,No,High School,at_risk
+STD0825,Student 0825,53.7,0.5,86.5,7.1,No,Bachelor's,at_risk
+STD0826,Student 0826,76.3,0.5,69.3,6.3,No,High School,at_risk
+STD0827,Student 0827,76.4,2.2,73.9,6.8,Yes,Primary School,at_risk
+STD0828,Student 0828,74.6,4.4,79.0,5.6,No,Master's,on_track
+STD0829,Student 0829,90.6,6.1,100.0,7.5,Yes,High School,on_track
+STD0830,Student 0830,43.9,7.0,65.9,7.7,Yes,No Schooling,at_risk
+STD0831,Student 0831,80.8,4.2,91.4,9.8,No,Bachelor's,on_track
+STD0832,Student 0832,94.7,3.7,90.7,6.4,No,Primary School,on_track
+STD0833,Student 0833,62.5,2.6,78.4,6.8,No,Bachelor's,on_track
+STD0834,Student 0834,71.4,4.5,85.9,6.5,Yes,Bachelor's,on_track
+STD0835,Student 0835,67.0,2.0,85.1,7.3,No,Master's,on_track
+STD0836,Student 0836,65.3,1.2,73.5,7.5,No,Master's,at_risk
+STD0837,Student 0837,72.1,3.6,82.7,7.0,No,High School,on_track
+STD0838,Student 0838,93.1,5.8,82.7,8.3,No,Bachelor's,on_track
+STD0839,Student 0839,98.0,1.0,83.5,6.4,Yes,High School,on_track
+STD0840,Student 0840,72.0,2.2,76.2,8.2,No,Bachelor's,on_track
+STD0841,Student 0841,98.9,3.5,90.7,7.7,No,High School,on_track
+STD0842,Student 0842,76.4,3.4,72.8,7.1,No,No Schooling,on_track
+STD0843,Student 0843,97.0,4.9,94.5,6.8,No,No Schooling,on_track
+STD0844,Student 0844,74.9,10.5,85.7,9.8,No,No Schooling,on_track
+STD0845,Student 0845,77.6,0.5,79.0,6.2,No,Primary School,at_risk
+STD0846,Student 0846,80.4,10.8,88.1,7.4,No,High School,on_track
+STD0847,Student 0847,100.0,10.2,91.7,6.3,Yes,Master's,on_track
+STD0848,Student 0848,86.2,6.1,96.2,9.1,Yes,High School,on_track
+STD0849,Student 0849,67.5,3.9,85.2,8.1,No,Bachelor's,on_track
+STD0850,Student 0850,87.6,2.0,91.0,6.4,No,Bachelor's,on_track
+STD0851,Student 0851,71.7,6.1,95.2,7.7,No,Bachelor's,on_track
+STD0852,Student 0852,70.1,4.1,77.4,7.4,No,High School,on_track
+STD0853,Student 0853,86.9,2.7,94.0,6.5,No,Master's,on_track
+STD0854,Student 0854,76.4,6.0,78.9,7.9,No,Bachelor's,on_track
+STD0855,Student 0855,79.3,6.7,93.8,7.5,No,Bachelor's,on_track
+STD0856,Student 0856,76.2,8.2,87.2,7.3,No,Master's,on_track
+STD0857,Student 0857,80.0,1.8,76.4,7.1,No,High School,on_track
+STD0858,Student 0858,81.1,7.5,94.9,7.6,No,High School,on_track
+STD0859,Student 0859,52.8,2.7,79.4,7.4,No,Master's,on_track
+STD0860,Student 0860,84.0,4.0,92.1,7.2,No,High School,on_track
+STD0861,Student 0861,64.2,4.5,80.6,6.4,No,Bachelor's,on_track
+STD0862,Student 0862,58.7,7.1,85.0,9.0,No,No Schooling,on_track
+STD0863,Student 0863,75.3,5.6,84.0,5.9,Yes,No Schooling,on_track
+STD0864,Student 0864,77.0,2.6,84.4,7.6,No,High School,on_track
+STD0865,Student 0865,67.7,0.5,78.4,6.7,No,No Schooling,at_risk
+STD0866,Student 0866,86.0,4.8,88.5,9.0,Yes,Master's,on_track
+STD0867,Student 0867,59.9,3.8,81.5,6.1,No,No Schooling,at_risk
+STD0868,Student 0868,71.1,1.1,67.0,6.3,No,Bachelor's,at_risk
+STD0869,Student 0869,69.0,4.2,79.3,6.0,No,Primary School,on_track
+STD0870,Student 0870,75.4,3.4,74.8,7.5,No,Master's,on_track
+STD0871,Student 0871,79.3,8.2,87.3,5.6,Yes,High School,on_track
+STD0872,Student 0872,63.9,11.2,95.5,6.6,Yes,No Schooling,on_track
+STD0873,Student 0873,84.7,6.6,84.9,4.7,No,No Schooling,on_track
+STD0874,Student 0874,76.8,3.3,84.0,7.4,No,High School,on_track
+STD0875,Student 0875,53.3,3.7,78.9,6.5,No,Master's,on_track
+STD0876,Student 0876,52.5,1.8,57.6,5.5,No,Master's,at_risk
+STD0877,Student 0877,75.9,2.1,79.1,8.3,No,High School,on_track
+STD0878,Student 0878,73.3,3.1,78.4,5.7,Yes,High School,at_risk
+STD0879,Student 0879,74.8,2.9,65.3,8.0,No,Primary School,at_risk
+STD0880,Student 0880,75.7,1.0,69.0,6.3,Yes,High School,at_risk
+STD0881,Student 0881,78.7,8.2,99.5,8.9,No,High School,on_track
+STD0882,Student 0882,87.4,9.0,98.5,7.9,Yes,High School,on_track
+STD0883,Student 0883,62.7,8.0,85.7,6.0,No,Bachelor's,on_track
+STD0884,Student 0884,61.9,9.2,90.2,6.1,No,Master's,on_track
+STD0885,Student 0885,62.9,13.3,94.6,7.8,No,No Schooling,on_track
+STD0886,Student 0886,79.5,1.8,81.2,6.8,Yes,Primary School,at_risk
+STD0887,Student 0887,90.9,13.0,96.4,6.9,Yes,Primary School,on_track
+STD0888,Student 0888,70.8,2.6,82.2,8.5,No,Primary School,on_track
+STD0889,Student 0889,46.0,5.4,70.0,6.3,No,Primary School,at_risk
+STD0890,Student 0890,55.6,0.8,75.9,7.2,Yes,Bachelor's,at_risk
+STD0891,Student 0891,66.0,2.3,88.1,8.2,No,Primary School,on_track
+STD0892,Student 0892,69.3,6.7,94.5,8.0,No,Bachelor's,on_track
+STD0893,Student 0893,71.1,5.5,81.5,6.9,No,Master's,on_track
+STD0894,Student 0894,76.5,2.6,72.2,6.8,Yes,Master's,at_risk
+STD0895,Student 0895,72.3,3.7,87.2,5.2,No,Bachelor's,on_track
+STD0896,Student 0896,88.6,2.2,83.9,5.9,Yes,Primary School,on_track
+STD0897,Student 0897,67.9,6.7,83.5,7.5,Yes,No Schooling,at_risk
+STD0898,Student 0898,65.7,8.6,82.6,6.9,No,Primary School,on_track
+STD0899,Student 0899,81.7,1.8,85.2,7.2,No,Master's,on_track
+STD0900,Student 0900,57.6,3.4,71.0,8.2,No,Master's,at_risk
+STD0901,Student 0901,80.7,1.0,83.3,5.8,No,High School,on_track
+STD0902,Student 0902,77.2,4.1,88.7,6.8,Yes,High School,on_track
+STD0903,Student 0903,74.2,5.0,91.0,7.3,Yes,High School,on_track
+STD0904,Student 0904,95.1,4.3,94.3,6.3,No,High School,on_track
+STD0905,Student 0905,68.5,4.7,75.6,8.7,No,Master's,on_track
+STD0906,Student 0906,100.0,3.1,93.4,8.1,No,Primary School,on_track
+STD0907,Student 0907,73.3,3.2,91.2,7.4,Yes,High School,on_track
+STD0908,Student 0908,60.7,3.1,70.5,9.1,Yes,High School,at_risk
+STD0909,Student 0909,76.8,2.3,75.7,5.5,Yes,Primary School,at_risk
+STD0910,Student 0910,63.1,2.5,85.4,7.1,No,High School,on_track
+STD0911,Student 0911,67.0,4.8,85.8,7.5,No,Master's,on_track
+STD0912,Student 0912,80.8,8.2,100.0,6.1,No,Primary School,on_track
+STD0913,Student 0913,82.7,1.5,78.5,7.4,No,High School,on_track
+STD0914,Student 0914,68.5,3.2,68.9,5.9,Yes,High School,at_risk
+STD0915,Student 0915,87.8,1.3,92.2,7.9,No,Primary School,on_track
+STD0916,Student 0916,89.9,2.3,77.0,8.3,Yes,No Schooling,on_track
+STD0917,Student 0917,93.2,2.6,87.1,7.4,No,High School,on_track
+STD0918,Student 0918,82.4,3.9,82.9,5.1,No,No Schooling,on_track
+STD0919,Student 0919,92.4,3.8,94.2,6.0,No,High School,on_track
+STD0920,Student 0920,53.4,3.4,75.6,7.7,Yes,Bachelor's,at_risk
+STD0921,Student 0921,72.2,4.5,85.9,7.1,No,Bachelor's,on_track
+STD0922,Student 0922,65.6,1.7,70.6,4.1,No,Master's,at_risk
+STD0923,Student 0923,77.4,3.9,89.5,8.5,Yes,High School,on_track
+STD0924,Student 0924,69.1,5.6,100.0,7.3,Yes,Bachelor's,on_track
+STD0925,Student 0925,74.0,1.7,82.6,6.2,No,Bachelor's,on_track
+STD0926,Student 0926,98.6,0.7,85.4,8.2,Yes,Primary School,on_track
+STD0927,Student 0927,74.0,6.7,74.6,6.4,Yes,High School,on_track
+STD0928,Student 0928,81.0,1.3,73.3,6.3,Yes,High School,at_risk
+STD0929,Student 0929,73.2,2.2,75.8,7.5,Yes,Bachelor's,at_risk
+STD0930,Student 0930,76.9,5.5,85.4,9.1,No,High School,on_track
+STD0931,Student 0931,76.1,1.6,82.3,8.9,No,Primary School,on_track
+STD0932,Student 0932,81.4,6.4,96.7,7.5,Yes,Master's,on_track
+STD0933,Student 0933,90.0,2.0,93.9,7.6,No,Primary School,on_track
+STD0934,Student 0934,95.8,1.8,84.2,8.0,Yes,Master's,on_track
+STD0935,Student 0935,79.7,1.3,68.7,5.7,Yes,Bachelor's,at_risk
+STD0936,Student 0936,83.1,2.0,88.7,7.8,Yes,Bachelor's,on_track
+STD0937,Student 0937,62.2,5.0,78.9,6.3,No,Bachelor's,on_track
+STD0938,Student 0938,74.9,2.2,70.8,7.5,No,Primary School,at_risk
+STD0939,Student 0939,87.3,6.7,95.6,6.8,No,Bachelor's,on_track
+STD0940,Student 0940,86.4,3.5,90.0,7.7,Yes,Bachelor's,on_track
+STD0941,Student 0941,78.5,3.7,66.3,7.2,Yes,Bachelor's,on_track
+STD0942,Student 0942,86.6,1.7,72.1,4.0,Yes,High School,at_risk
+STD0943,Student 0943,81.9,7.3,90.2,7.3,No,Primary School,on_track
+STD0944,Student 0944,90.4,5.7,93.0,7.8,Yes,High School,on_track
+STD0945,Student 0945,79.5,5.6,84.7,7.6,No,High School,on_track
+STD0946,Student 0946,71.7,3.0,75.6,7.0,No,High School,on_track
+STD0947,Student 0947,80.0,1.1,87.5,8.9,No,Bachelor's,on_track
+STD0948,Student 0948,40.8,3.8,68.4,7.4,No,Bachelor's,at_risk
+STD0949,Student 0949,80.6,4.9,87.0,7.6,Yes,Bachelor's,on_track
+STD0950,Student 0950,35.0,4.9,65.0,8.2,No,High School,at_risk
+STD0951,Student 0951,55.3,4.5,65.8,7.5,Yes,High School,at_risk
+STD0952,Student 0952,81.4,4.4,89.5,6.1,No,High School,on_track
+STD0953,Student 0953,81.7,2.0,81.1,4.4,No,Primary School,at_risk
+STD0954,Student 0954,62.1,2.0,77.2,6.6,Yes,No Schooling,at_risk
+STD0955,Student 0955,67.5,1.3,74.5,7.9,No,High School,on_track
+STD0956,Student 0956,92.4,6.7,84.8,6.7,Yes,High School,on_track
+STD0957,Student 0957,70.2,10.9,97.3,8.0,Yes,High School,on_track
+STD0958,Student 0958,100.0,14.0,97.9,7.3,No,No Schooling,on_track
+STD0959,Student 0959,76.0,4.0,92.9,8.5,No,High School,on_track
+STD0960,Student 0960,80.9,4.4,93.5,6.8,No,No Schooling,on_track
+STD0961,Student 0961,95.4,3.1,95.1,7.6,No,Bachelor's,on_track
+STD0962,Student 0962,77.6,4.0,80.8,7.7,No,High School,on_track
+STD0963,Student 0963,64.0,1.6,69.4,8.8,Yes,High School,at_risk
+STD0964,Student 0964,74.7,3.0,74.8,5.2,Yes,Primary School,at_risk
+STD0965,Student 0965,75.6,1.8,71.9,6.6,No,Master's,on_track
+STD0966,Student 0966,59.6,2.8,67.8,8.0,Yes,High School,at_risk
+STD0967,Student 0967,72.9,1.9,85.5,8.8,No,Bachelor's,on_track
+STD0968,Student 0968,67.1,4.9,82.5,7.4,Yes,High School,on_track
+STD0969,Student 0969,87.1,5.3,79.4,6.8,Yes,Bachelor's,on_track
+STD0970,Student 0970,76.4,4.3,89.3,7.9,No,Master's,on_track
+STD0971,Student 0971,72.6,2.1,83.5,8.1,No,High School,on_track
+STD0972,Student 0972,74.7,1.2,87.8,6.7,No,Bachelor's,on_track
+STD0973,Student 0973,78.7,5.4,90.5,7.5,No,Primary School,on_track
+STD0974,Student 0974,83.4,3.5,90.0,8.4,Yes,Bachelor's,on_track
+STD0975,Student 0975,64.0,0.6,79.8,9.2,No,High School,at_risk
+STD0976,Student 0976,63.5,3.8,82.3,7.9,Yes,No Schooling,at_risk
+STD0977,Student 0977,89.3,4.4,81.3,7.1,No,Master's,on_track
+STD0978,Student 0978,71.1,0.9,73.0,7.0,Yes,Master's,at_risk
+STD0979,Student 0979,59.0,4.9,79.4,7.7,No,High School,on_track
+STD0980,Student 0980,81.3,1.0,76.1,7.0,Yes,Master's,at_risk
+STD0981,Student 0981,81.6,1.9,85.5,7.3,No,High School,on_track
+STD0982,Student 0982,57.6,1.0,75.1,5.9,No,High School,at_risk
+STD0983,Student 0983,78.8,1.7,85.4,8.5,No,Master's,on_track
+STD0984,Student 0984,84.8,1.2,76.7,5.8,Yes,High School,at_risk
+STD0985,Student 0985,80.5,6.7,84.2,6.6,No,High School,on_track
+STD0986,Student 0986,83.6,2.9,88.0,7.2,Yes,Bachelor's,on_track
+STD0987,Student 0987,59.1,2.4,76.6,9.3,Yes,Primary School,at_risk
+STD0988,Student 0988,80.0,7.1,79.5,6.6,Yes,High School,on_track
+STD0989,Student 0989,72.4,6.9,81.0,6.4,Yes,High School,on_track
+STD0990,Student 0990,70.2,2.6,68.4,6.5,No,Bachelor's,on_track
+STD0991,Student 0991,86.4,4.2,86.6,8.9,Yes,Primary School,on_track
+STD0992,Student 0992,93.8,2.2,82.5,4.0,No,Primary School,on_track
+STD0993,Student 0993,97.5,3.2,85.5,6.0,No,Bachelor's,on_track
+STD0994,Student 0994,91.8,1.4,98.6,10.0,No,Primary School,on_track
+STD0995,Student 0995,74.7,4.6,78.0,7.7,No,High School,on_track
+STD0996,Student 0996,80.2,7.3,92.8,5.9,No,Bachelor's,on_track
+STD0997,Student 0997,85.2,6.5,100.0,7.1,Yes,Bachelor's,on_track
+STD0998,Student 0998,77.5,3.6,90.1,7.2,No,No Schooling,on_track
+STD0999,Student 0999,77.6,0.6,76.7,8.0,Yes,Master's,at_risk
+STD1000,Student 1000,85.9,2.1,76.6,9.1,Yes,Bachelor's,at_risk
+STD1001,Student 1001,75.3,3.2,71.1,7.5,Yes,High School,at_risk
+STD1002,Student 1002,67.2,1.1,73.1,6.5,No,Bachelor's,at_risk
+STD1003,Student 1003,71.0,0.9,74.3,8.0,No,Bachelor's,at_risk
+STD1004,Student 1004,83.6,8.6,87.9,6.3,No,Bachelor's,on_track
+STD1005,Student 1005,76.0,6.0,83.2,6.0,No,High School,on_track
+STD1006,Student 1006,80.1,4.9,83.5,5.2,No,Bachelor's,on_track
+STD1007,Student 1007,84.0,5.5,89.6,5.4,No,Master's,on_track
+STD1008,Student 1008,71.5,1.2,66.0,6.1,Yes,High School,at_risk
+STD1009,Student 1009,85.1,1.7,77.9,5.8,No,Bachelor's,on_track
+STD1010,Student 1010,80.5,4.0,84.8,7.4,No,Bachelor's,on_track
+STD1011,Student 1011,61.2,4.3,76.0,5.8,No,Master's,at_risk
+STD1012,Student 1012,93.3,1.0,89.4,4.0,Yes,Master's,on_track
+STD1013,Student 1013,70.0,3.8,81.3,6.0,No,Primary School,on_track
+STD1014,Student 1014,56.1,3.3,61.6,6.6,Yes,Primary School,at_risk
+STD1015,Student 1015,63.5,6.3,80.8,6.4,Yes,High School,on_track
+STD1016,Student 1016,63.7,4.3,81.4,8.8,Yes,High School,at_risk
+STD1017,Student 1017,76.6,9.2,89.9,6.4,No,High School,on_track
+STD1018,Student 1018,72.7,2.6,70.8,8.1,Yes,Bachelor's,at_risk
+STD1019,Student 1019,72.0,1.3,88.9,7.1,No,Master's,on_track
+STD1020,Student 1020,83.4,9.1,83.8,7.1,Yes,High School,on_track
+STD1021,Student 1021,80.1,4.4,88.6,6.2,No,Bachelor's,on_track
+STD1022,Student 1022,79.8,3.3,81.6,7.0,Yes,Primary School,on_track
+STD1023,Student 1023,80.9,1.7,84.7,6.3,No,High School,on_track
+STD1024,Student 1024,83.4,2.6,94.8,7.3,No,No Schooling,on_track
+STD1025,Student 1025,50.7,2.5,75.5,6.8,No,High School,at_risk
+STD1026,Student 1026,71.6,1.3,70.1,6.1,Yes,High School,at_risk
+STD1027,Student 1027,49.8,0.5,77.1,8.2,No,Bachelor's,at_risk
+STD1028,Student 1028,76.4,2.5,78.4,7.6,No,Bachelor's,on_track
+STD1029,Student 1029,75.9,5.6,86.4,6.6,No,High School,on_track
+STD1030,Student 1030,88.5,7.7,82.5,7.3,Yes,No Schooling,on_track
+STD1031,Student 1031,90.3,6.5,86.1,7.0,No,Primary School,on_track
+STD1032,Student 1032,78.4,6.8,87.7,6.1,No,Master's,on_track
+STD1033,Student 1033,70.0,1.4,76.6,7.2,Yes,Master's,at_risk
+STD1034,Student 1034,81.8,4.1,74.9,6.4,No,High School,on_track
+STD1035,Student 1035,69.7,4.9,84.5,6.1,No,High School,on_track
+STD1036,Student 1036,76.0,5.1,78.3,5.3,No,High School,on_track
+STD1037,Student 1037,87.8,3.2,94.0,6.7,No,Bachelor's,on_track
+STD1038,Student 1038,69.3,3.7,76.0,7.7,Yes,High School,on_track
+STD1039,Student 1039,85.7,6.4,82.9,6.3,No,No Schooling,on_track
+STD1040,Student 1040,84.1,4.8,91.5,9.9,No,High School,on_track
+STD1041,Student 1041,64.5,5.4,73.8,8.1,Yes,High School,at_risk
+STD1042,Student 1042,87.7,2.4,94.9,8.5,No,High School,on_track
+STD1043,Student 1043,84.4,5.2,89.5,8.0,No,Primary School,on_track
+STD1044,Student 1044,77.2,3.7,85.2,9.1,No,Bachelor's,on_track
+STD1045,Student 1045,66.9,6.0,82.2,6.2,Yes,High School,on_track
+STD1046,Student 1046,65.7,2.0,67.6,4.3,No,High School,at_risk
+STD1047,Student 1047,69.5,5.6,75.4,6.6,No,High School,on_track
+STD1048,Student 1048,82.5,2.6,87.2,7.7,No,High School,on_track
+STD1049,Student 1049,64.5,5.7,75.6,7.3,No,Bachelor's,on_track
+STD1050,Student 1050,81.3,4.1,79.5,7.4,No,Master's,on_track
+STD1051,Student 1051,61.1,3.5,84.4,8.6,No,Primary School,on_track
+STD1052,Student 1052,73.6,2.8,84.7,7.5,No,Master's,on_track
+STD1053,Student 1053,77.3,3.3,76.6,8.0,No,Bachelor's,on_track
+STD1054,Student 1054,100.0,2.5,85.2,6.1,No,Bachelor's,on_track
+STD1055,Student 1055,59.5,2.7,69.0,5.9,No,High School,at_risk
+STD1056,Student 1056,93.7,4.7,100.0,8.9,Yes,High School,on_track
+STD1057,Student 1057,77.8,0.7,85.2,7.2,No,No Schooling,on_track
+STD1058,Student 1058,80.9,5.6,80.9,6.4,Yes,Master's,on_track
+STD1059,Student 1059,77.4,5.7,85.8,6.4,Yes,Bachelor's,on_track
+STD1060,Student 1060,81.3,2.8,74.9,6.4,No,High School,on_track
+STD1061,Student 1061,74.2,3.8,77.8,6.3,No,High School,on_track
+STD1062,Student 1062,93.4,1.6,85.4,5.7,No,No Schooling,on_track
+STD1063,Student 1063,70.5,4.5,83.2,5.4,No,Primary School,on_track
+STD1064,Student 1064,89.6,1.7,84.5,6.9,No,Bachelor's,on_track
+STD1065,Student 1065,68.3,0.5,76.5,6.4,No,High School,at_risk
+STD1066,Student 1066,75.3,7.5,90.4,8.3,No,Bachelor's,on_track
+STD1067,Student 1067,63.1,1.4,71.2,7.4,Yes,Bachelor's,at_risk
+STD1068,Student 1068,81.5,3.2,83.1,7.4,No,Bachelor's,on_track
+STD1069,Student 1069,93.3,3.9,82.8,6.3,Yes,Bachelor's,on_track
+STD1070,Student 1070,75.1,4.7,82.1,7.0,Yes,No Schooling,on_track
+STD1071,Student 1071,73.6,3.4,81.5,7.5,Yes,Bachelor's,on_track
+STD1072,Student 1072,62.6,4.2,81.2,7.9,No,Bachelor's,on_track
+STD1073,Student 1073,73.2,2.8,73.7,7.0,No,High School,on_track
+STD1074,Student 1074,56.9,0.9,67.7,8.3,No,Primary School,at_risk
+STD1075,Student 1075,65.0,3.3,81.2,7.1,No,Primary School,on_track
+STD1076,Student 1076,78.7,5.1,96.2,8.0,No,Primary School,on_track
+STD1077,Student 1077,91.8,1.5,82.5,6.6,Yes,High School,on_track
+STD1078,Student 1078,100.0,3.9,87.4,5.1,No,Primary School,on_track
+STD1079,Student 1079,69.0,10.4,92.2,7.4,No,Bachelor's,on_track
+STD1080,Student 1080,93.2,3.2,82.8,7.9,No,Primary School,on_track
+STD1081,Student 1081,78.9,3.3,88.8,7.7,Yes,No Schooling,on_track
+STD1082,Student 1082,74.2,0.8,76.6,7.6,Yes,High School,at_risk
+STD1083,Student 1083,81.2,1.4,77.2,6.7,No,Primary School,on_track
+STD1084,Student 1084,76.7,1.8,75.1,6.2,Yes,Master's,at_risk
+STD1085,Student 1085,77.3,5.0,83.2,7.7,No,High School,on_track
+STD1086,Student 1086,71.1,1.6,86.9,7.6,No,Primary School,at_risk
+STD1087,Student 1087,59.2,0.5,67.2,6.5,Yes,Primary School,at_risk
+STD1088,Student 1088,57.5,4.4,76.5,8.3,Yes,High School,at_risk
+STD1089,Student 1089,83.8,1.9,85.7,6.1,No,Bachelor's,on_track
+STD1090,Student 1090,72.7,0.8,72.7,6.5,No,Bachelor's,at_risk
+STD1091,Student 1091,68.8,5.4,86.5,8.9,No,High School,on_track
+STD1092,Student 1092,76.1,2.5,80.9,8.1,Yes,Bachelor's,at_risk
+STD1093,Student 1093,85.5,4.7,74.9,6.7,Yes,High School,on_track
+STD1094,Student 1094,78.2,0.8,81.7,7.4,No,Bachelor's,on_track
+STD1095,Student 1095,68.1,0.5,75.7,7.3,No,High School,at_risk
+STD1096,Student 1096,90.7,3.7,82.2,4.1,Yes,High School,on_track
+STD1097,Student 1097,95.0,1.3,85.6,6.1,No,Bachelor's,on_track
+STD1098,Student 1098,81.9,3.7,86.8,7.0,No,Bachelor's,on_track
+STD1099,Student 1099,87.7,3.7,95.0,6.7,No,High School,on_track
+STD1100,Student 1100,90.9,3.4,81.4,7.4,No,Master's,on_track
+STD1101,Student 1101,89.6,6.7,91.9,8.3,No,Master's,on_track
+STD1102,Student 1102,83.4,14.0,100.0,6.7,Yes,Primary School,on_track
+STD1103,Student 1103,83.2,4.4,84.8,5.9,Yes,Bachelor's,on_track
+STD1104,Student 1104,82.2,10.4,98.4,7.5,No,Bachelor's,on_track
+STD1105,Student 1105,62.8,2.6,93.0,6.7,No,High School,on_track
+STD1106,Student 1106,84.4,1.1,86.0,6.9,No,High School,on_track
+STD1107,Student 1107,59.7,2.0,81.3,6.8,No,Master's,on_track
+STD1108,Student 1108,66.5,2.7,76.0,9.6,Yes,Bachelor's,at_risk
+STD1109,Student 1109,91.6,11.0,87.0,4.6,Yes,High School,on_track
+STD1110,Student 1110,86.1,3.5,80.7,6.7,Yes,No Schooling,on_track
+STD1111,Student 1111,93.8,6.9,95.0,7.1,Yes,High School,on_track
+STD1112,Student 1112,72.7,2.4,81.6,6.2,No,Master's,on_track
+STD1113,Student 1113,62.2,2.2,79.7,8.1,No,Bachelor's,on_track
+STD1114,Student 1114,73.1,0.8,77.8,8.0,No,No Schooling,at_risk
+STD1115,Student 1115,77.2,10.8,91.6,7.0,No,Master's,on_track
+STD1116,Student 1116,76.9,8.4,88.9,6.8,No,Bachelor's,on_track
+STD1117,Student 1117,89.6,4.0,89.2,7.0,Yes,High School,on_track
+STD1118,Student 1118,71.7,2.8,85.3,7.0,No,No Schooling,on_track
+STD1119,Student 1119,80.2,3.6,75.0,7.0,Yes,High School,on_track
+STD1120,Student 1120,64.1,1.1,79.5,6.9,No,No Schooling,at_risk
+STD1121,Student 1121,81.4,4.7,83.1,7.4,No,High School,on_track
+STD1122,Student 1122,76.0,7.9,89.7,7.9,Yes,Bachelor's,on_track
+STD1123,Student 1123,67.0,8.2,80.3,5.7,Yes,Master's,on_track
+STD1124,Student 1124,73.2,0.8,82.5,5.9,Yes,High School,at_risk
+STD1125,Student 1125,73.8,6.8,82.2,5.2,No,Master's,on_track
+STD1126,Student 1126,72.8,1.1,77.0,8.1,Yes,Master's,at_risk
+STD1127,Student 1127,97.3,0.5,86.7,7.4,Yes,No Schooling,on_track
+STD1128,Student 1128,74.8,7.0,79.5,7.7,Yes,Primary School,on_track
+STD1129,Student 1129,73.1,2.3,77.8,5.5,No,Bachelor's,on_track
+STD1130,Student 1130,50.8,6.4,78.8,9.1,No,Bachelor's,on_track
+STD1131,Student 1131,65.3,6.0,78.8,6.4,No,High School,on_track
+STD1132,Student 1132,72.8,5.5,82.3,7.3,No,Bachelor's,on_track
+STD1133,Student 1133,67.8,3.6,84.4,8.0,Yes,Bachelor's,on_track
+STD1134,Student 1134,92.6,1.2,80.7,6.0,No,Bachelor's,on_track
+STD1135,Student 1135,74.0,2.7,80.3,6.5,Yes,Bachelor's,on_track
+STD1136,Student 1136,91.5,8.3,94.1,7.3,Yes,No Schooling,on_track
+STD1137,Student 1137,76.7,6.5,82.6,10.0,No,Primary School,on_track
+STD1138,Student 1138,76.4,2.8,82.1,7.4,Yes,Primary School,at_risk
+STD1139,Student 1139,74.9,2.8,71.7,8.9,Yes,Master's,at_risk
+STD1140,Student 1140,76.0,5.2,90.8,8.4,No,Master's,on_track
+STD1141,Student 1141,96.6,3.8,88.2,7.5,No,Bachelor's,on_track
+STD1142,Student 1142,48.2,2.9,67.4,6.0,Yes,Primary School,at_risk
+STD1143,Student 1143,52.0,4.9,70.0,8.3,No,High School,at_risk
+STD1144,Student 1144,69.5,4.8,81.2,5.5,No,Primary School,on_track
+STD1145,Student 1145,76.2,2.0,85.1,8.9,Yes,High School,at_risk
+STD1146,Student 1146,84.3,4.3,79.0,7.3,Yes,High School,on_track
+STD1147,Student 1147,81.7,4.6,79.4,4.2,No,Bachelor's,on_track
+STD1148,Student 1148,71.4,3.4,83.4,6.7,No,Primary School,on_track
+STD1149,Student 1149,88.2,1.9,88.7,7.8,No,Bachelor's,on_track
+STD1150,Student 1150,88.4,2.6,71.3,6.8,No,Master's,on_track
+STD1151,Student 1151,78.2,1.6,90.5,7.9,Yes,Bachelor's,on_track
+STD1152,Student 1152,87.6,4.4,90.5,6.2,No,No Schooling,on_track
+STD1153,Student 1153,79.3,0.8,82.7,5.7,No,Master's,on_track
+STD1154,Student 1154,69.3,8.8,83.8,7.0,Yes,Bachelor's,on_track
+STD1155,Student 1155,84.4,7.7,81.0,7.1,No,High School,on_track
+STD1156,Student 1156,77.3,4.7,85.2,6.7,Yes,Bachelor's,on_track
+STD1157,Student 1157,76.0,6.2,85.2,8.5,No,Master's,on_track
+STD1158,Student 1158,93.7,6.0,95.0,6.2,No,High School,on_track
+STD1159,Student 1159,46.6,3.8,71.9,7.4,No,High School,at_risk
+STD1160,Student 1160,59.0,3.0,77.6,7.2,No,High School,at_risk
+STD1161,Student 1161,61.8,2.7,70.0,5.4,No,No Schooling,at_risk
+STD1162,Student 1162,71.6,9.1,89.4,5.6,Yes,Bachelor's,on_track
+STD1163,Student 1163,72.9,1.8,72.3,7.1,No,Primary School,at_risk
+STD1164,Student 1164,57.9,1.8,90.1,9.3,No,High School,on_track
+STD1165,Student 1165,64.2,6.6,93.9,7.7,Yes,High School,on_track
+STD1166,Student 1166,65.7,6.2,90.7,5.2,No,High School,on_track
+STD1167,Student 1167,100.0,2.9,91.1,4.0,Yes,High School,on_track
+STD1168,Student 1168,97.6,5.0,93.4,7.9,No,Bachelor's,on_track
+STD1169,Student 1169,71.1,5.5,90.9,7.0,No,High School,on_track
+STD1170,Student 1170,71.6,1.1,78.9,8.4,No,Primary School,at_risk
+STD1171,Student 1171,62.2,8.0,74.1,6.1,No,Master's,on_track
+STD1172,Student 1172,53.1,5.5,83.5,7.5,Yes,Master's,on_track
+STD1173,Student 1173,74.6,4.7,92.1,8.0,No,High School,on_track
+STD1174,Student 1174,64.0,5.5,77.2,6.6,Yes,High School,on_track
+STD1175,Student 1175,75.0,4.3,72.4,6.6,Yes,No Schooling,at_risk
+STD1176,Student 1176,56.8,3.3,72.2,7.1,No,No Schooling,at_risk
+STD1177,Student 1177,66.9,3.8,69.9,7.7,No,High School,on_track
+STD1178,Student 1178,77.8,1.0,85.7,7.1,No,Master's,on_track
+STD1179,Student 1179,80.4,11.4,84.1,8.2,Yes,Bachelor's,on_track
+STD1180,Student 1180,81.0,3.2,82.0,6.6,Yes,High School,on_track
+STD1181,Student 1181,60.2,11.2,78.2,5.6,Yes,Master's,on_track
+STD1182,Student 1182,86.3,3.9,77.8,9.3,Yes,High School,on_track
+STD1183,Student 1183,66.4,2.2,78.2,6.4,No,High School,at_risk
+STD1184,Student 1184,83.6,7.9,85.8,6.5,Yes,High School,on_track
+STD1185,Student 1185,75.9,4.6,85.9,7.0,Yes,Primary School,at_risk
+STD1186,Student 1186,59.5,14.0,84.7,7.2,No,Master's,on_track
+STD1187,Student 1187,72.2,2.1,74.6,6.7,No,High School,on_track
+STD1188,Student 1188,80.4,8.1,73.3,7.1,Yes,Bachelor's,on_track
+STD1189,Student 1189,83.4,8.4,76.0,7.1,Yes,High School,on_track
+STD1190,Student 1190,74.3,5.8,93.1,7.3,Yes,Master's,on_track
+STD1191,Student 1191,94.4,8.4,100.0,4.5,No,Bachelor's,on_track
+STD1192,Student 1192,88.1,3.3,86.5,9.2,Yes,High School,on_track
+STD1193,Student 1193,72.9,1.8,70.8,6.9,Yes,Primary School,at_risk
+STD1194,Student 1194,85.0,2.3,83.5,7.7,No,Master's,on_track
+STD1195,Student 1195,99.2,3.7,91.5,5.6,Yes,High School,on_track
+STD1196,Student 1196,99.5,6.0,87.8,6.6,Yes,High School,on_track
+STD1197,Student 1197,61.3,1.9,72.4,6.4,Yes,Master's,at_risk
+STD1198,Student 1198,64.9,2.7,79.7,8.7,No,No Schooling,at_risk
+STD1199,Student 1199,93.8,2.0,83.1,6.5,No,High School,on_track
+STD1200,Student 1200,63.3,6.7,80.8,7.9,No,High School,on_track

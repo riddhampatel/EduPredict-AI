@@ -1,0 +1,43 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: edupredict-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: edupredict
+      POSTGRES_USER: edupredict
+      POSTGRES_PASSWORD: edupredict123
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ../sql/schema.sql:/docker-entrypoint-initdb.d/schema.sql
+
+  backend:
+    build:
+      context: ../..
+      dockerfile: backend/Dockerfile
+    container_name: edupredict-backend
+    environment:
+      DATABASE_URL: postgresql+psycopg://edupredict:edupredict123@postgres:5432/edupredict
+      SECRET_KEY: change-this-in-prod
+      ACCESS_TOKEN_EXPIRE_MINUTES: 120
+    ports:
+      - "8000:8000"
+    depends_on:
+      - postgres
+
+  frontend:
+    build:
+      context: ../..
+      dockerfile: frontend/Dockerfile
+    container_name: edupredict-frontend
+    environment:
+      VITE_API_BASE_URL: http://localhost:8000
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:
